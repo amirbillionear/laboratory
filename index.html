@@ -13,44 +13,41 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Cpath d='M11.7857 0C16.3223 0 20 3.67766 20 8.21429V20C15.4634 20 11.7857 16.3223 11.7857 11.7857V0Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C24.5366 20 28.2143 23.6777 28.2143 28.2143V40C23.6777 40 20 36.3223 20 31.7857V20Z' fill='%23ffffff'/%3E%3Cpath d='M40 11.7857C40 16.3223 36.3223 20 31.7857 20H20C20 15.4634 23.6777 11.7857 28.2143 11.7857H40Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C20 24.5366 16.3223 28.2143 11.7857 28.2143H0C0 23.6777 3.67766 20 8.21429 20H20Z' fill='%23ffffff'/%3E%3C/svg%3E" />
 
   <!-- Preload critical self-hosted Persian fonts & preconnect CDN origins -->
-  <link rel="preload" href="/fonts/ModamFaNum-Regular.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/fonts/Peyda-Regular.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b2de445b-add2-4504-abe2-a8b91a56c948.webp" as="image" type="image/webp" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
-
+  <link rel="preload" href="./public/fonts/ModamFaNum-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./public/fonts/Peyda-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="./public/hero.webp" fetchpriority="high" />
   <style>
     @font-face {
       font-family: 'ModamFaNum';
-      src: url('/fonts/ModamFaNum-Regular.woff2') format('woff2');
+      src: url('./public/fonts/ModamFaNum-Regular.woff2') format('woff2');
       font-weight: 400;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: 'ModamFaNum';
-      src: url('/fonts/ModamFaNum-Medium.woff2') format('woff2');
+      src: url('./public/fonts/ModamFaNum-Medium.woff2') format('woff2');
       font-weight: 500;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: 'Peyda';
-      src: url('/fonts/Peyda-Regular.woff2') format('woff2');
+      src: url('./public/fonts/Peyda-Regular.woff2') format('woff2');
       font-weight: 400;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: 'Peyda';
-      src: url('/fonts/Peyda-Medium.woff2') format('woff2');
+      src: url('./public/fonts/Peyda-Medium.woff2') format('woff2');
       font-weight: 500;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: 'Peyda';
-      src: url('/fonts/Peyda-Bold.woff2') format('woff2');
+      src: url('./public/fonts/Peyda-Bold.woff2') format('woff2');
       font-weight: 700 800;
       font-style: normal;
       font-display: swap;
@@ -79,7 +76,7 @@
       --u: calc(100vw / 1944);
       --gutter: calc(64 * var(--u));
       --t: clamp(0.68px, calc(100vw / 2284), 1px);
-      --atlas: url("https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b2de445b-add2-4504-abe2-a8b91a56c948.webp");
+      --atlas: url("./public/atlas.webp");
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -1091,58 +1088,6 @@
     .footer-brand:hover { color: var(--red); }
 
     /* ================= LOADER & TOAST ================= */
-    .loader {
-      position: fixed;
-      inset: 0;
-      z-index: 30;
-      background: var(--dark);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      opacity: 1;
-      transition: opacity 450ms ease;
-    }
-
-    .loader.is-leaving { opacity: 0; pointer-events: none; }
-
-    .loader-indicator {
-      position: relative;
-      width: 72px;
-      height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .loader-ring {
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      border: 1px solid #5a2332;
-      border-top: 2px solid #f0677e;
-      animation: loaderSpin 900ms linear infinite;
-    }
-
-    @keyframes loaderSpin { to { transform: rotate(360deg); } }
-
-    .loader-pct {
-      color: var(--hero-ink);
-      font-family: var(--sans);
-      font-size: 16px;
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .loader-error {
-      color: #efcbd5;
-      font-family: var(--sans);
-      font-size: 15px;
-      text-align: center;
-      max-width: 36ch;
-      line-height: 1.7;
-    }
-
     .toast {
       position: fixed;
       bottom: 27px;
@@ -1363,6 +1308,91 @@
         .arc-tile { top: var(--static-top-m); }
       }
     }
+    /* Keep the page usable while the optional renderer initializes. */
+    .hero-ui {opacity:1}
+    .scene-container {background:#200e19 url('./public/hero.webp') center / cover no-repeat}
+    .scene-container canvas {opacity:0;transition:opacity .45s}
+    .is-scene-ready .scene-container canvas {opacity:1}
+    .scene-container::after {
+      content:""; position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(0deg,#10020cde,transparent 32%),linear-gradient(270deg,#17071191,transparent 58%);
+    }
+    .brand-tools {
+      position:absolute; top:5.4vh;right:var(--gutter);display:flex;align-items:center;
+      gap:22px;pointer-events:auto;
+    }
+    .hero-brand { position:static;gap:12px }
+    .hero-brand span {font-size:clamp(21px,1.8vw,32px)}
+    #language {
+      display:inline-flex;align-items:center;justify-content:center;min-width:56px;height:40px;
+      padding:0 12px;border:1px solid #ffffff70;border-radius:22px;background:#1a0b16a6;
+      color:#fff;font:500 14px var(--sans);cursor:pointer;transition:background .2s;
+    }
+    #language:hover {background:#a60031}
+    #language:focus-visible {outline:3px solid white;outline-offset:3px}
+    .hero-title {line-height:1.32;text-shadow:0 2px 18px #13041088}
+    .hero-nav a {font-size:14px;min-height:38px;padding-inline:14px}
+    .sample-card {background-color:#130b18a8}
+    .metric dt {font-size:13px}
+    .metric dd {direction:ltr;justify-content:flex-end}
+    .metric dd .unit {font-size:11px;color:#fffc}
+    .section-heading {line-height:1.38}
+    .test-card.is-masked {display:none}
+    .test-body h3,.kicker {font-size:14px}
+    .test-body p {font-size:13px;line-height:1.6}
+    .catalog-toggle {min-height:44px}
+    .footer-nav {flex-wrap:wrap}
+    :lang(en):root {--sans:Arial,sans-serif;--display:Georgia,serif}
+    :lang(en) #language {font-family:Peyda,Tahoma,sans-serif}
+    html[lang=en] :is(.hero-intro,.sample-card,.test-grid,.about-tiles,.faq,.membership-card) {text-align:left}
+    html[lang=en] .metric dd {justify-content:flex-start}
+    html[lang=en] .hero-nav,html[lang=en] .hero-nav a {border-radius:24px}
+    html[lang=en] .faq-item summary {padding-inline:0 34px}
+    html[lang=en] .faq-item summary::before,html[lang=en] .faq-item summary::after {left:auto;right:6px}
+    html[lang=en] .faq-answer {margin-inline:0 25px}
+    html[lang=en] .hero-title {letter-spacing:-.035em;line-height:1.1}
+    html[lang=en] .sample-card h2 {line-height:1.15}
+    html[lang=en] .hero-notes p {text-align:left;line-height:1.45}
+    @media(min-width:768px) {
+      :root {--grid-w:min(88vw,1260px);--section-copy:clamp(15px,1.05vw,17px)}
+      .hero-intro {top:29vh}
+      .hero-title {font-size:min(3.75vw,6.6vh,80px)}
+      .hero-notes {grid-template-columns:repeat(4,1fr);gap:3vw}
+      .hero-notes p.note-contact {grid-column:auto;text-align:start}
+      .hero-notes p {font-size:clamp(13px,1.05vw,17px)}
+      .sample-card {width:clamp(300px,23vw,430px);padding:clamp(20px,1.7vw,34px)}
+      .membership-grid {width:min(88vw,950px)}
+      html[lang=en] .about-tile + .about-tile {border-right:none;border-left:1px dashed var(--hairline)}
+      html[lang=en] .hero-intro,html[lang=en] .brand-tools {left:var(--gutter);right:auto}
+      html[lang=en] .sample-card {left:auto;right:var(--gutter)}
+      html[lang=en] .scene-container::after {transform:scaleX(-1)}
+      html[lang=en] .metric dt {font-size:12px}
+      .hero-story.static {height:100vh}
+    }
+    @media(min-width:768px) and (max-width:1050px){
+      .test-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+      .hero-nav a {padding-inline:10px}
+      .hero-intro {top:24vh}
+    }
+    @media(max-width:767px),(pointer:coarse) and (max-height:480px) {
+      .brand-tools {top:10px;left:var(--m-gutter);right:var(--m-gutter);justify-content:space-between}
+      .hero-nav a {min-height:42px;padding-inline:clamp(7px,2.7vw,14px);font-size:13px}
+      .hero-nav{max-width:100%}
+      .hero-title {font-size:clamp(29px,8.7vw,46px);max-width:16ch}
+      html[lang=en] .hero-title {max-width:none}
+      html[lang=en] .hero-title span {display:block}
+      .scene-container::after {background:linear-gradient(#130710bd,#1307106b 40%,transparent 73%,#12080d)}
+      .hero-notes p.note-contact {text-align:start}
+      .metric dt {font-size:12px}
+      .hero-brand span{font-size:22px}
+      .hero-story.static{height:auto}
+    }
+    @media(max-width:370px){
+      .hero-nav a {padding-inline:6px;font-size:12px}
+      .sample-card{padding:16px}
+      .metric dd{font-size:21px}
+    }
+    @media(prefers-reduced-motion:reduce){.scene-container canvas{transition:none}}
   </style>
 </head>
 <body>
@@ -1373,11 +1403,14 @@
         <div class="scene-container" id="sceneContainer"></div>
         <div class="hero-ui" id="heroUi">
           <div id="home" class="hero-focus-anchor" tabindex="-1" aria-label="خانه"></div>
+          <div class="brand-tools">
           <a href="#home" class="hero-brand" data-hero-link aria-label="آزمایشگاه سرا — خانه">
             <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Cpath d='M11.7857 0C16.3223 0 20 3.67766 20 8.21429V20C15.4634 20 11.7857 16.3223 11.7857 11.7857V0Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C24.5366 20 28.2143 23.6777 28.2143 28.2143V40C23.6777 40 20 36.3223 20 31.7857V20Z' fill='%23ffffff'/%3E%3Cpath d='M40 11.7857C40 16.3223 36.3223 20 31.7857 20H20C20 15.4634 23.6777 11.7857 28.2143 11.7857H40Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C20 24.5366 16.3223 28.2143 11.7857 28.2143H0C0 23.6777 3.67766 20 8.21429 20H20Z' fill='%23ffffff'/%3E%3C/svg%3E" alt="" width="54" height="54" loading="eager" decoding="async" />
             <span>آزمایشگاه سرا</span>
           </a>
 
+          <button type="button" id="language" lang="en">EN</button>
+          </div>
           <div class="hero-intro">
             <nav class="hero-nav" aria-label="منوی اصلی">
               <a href="#home" data-hero-link aria-current="location">خانه</a>
@@ -1595,26 +1628,8 @@
     </nav>
   </footer>
 
-  <!-- Loader -->
-  <div class="loader" id="loader" role="status" aria-live="polite">
-    <div class="loader-indicator" id="loaderIndicator">
-      <div class="loader-ring"></div>
-      <span class="loader-pct" id="loaderPct">۰٪</span>
-    </div>
-  </div>
-
   <!-- WebGL Lost Context Toast -->
   <div class="toast" id="toast" role="alert" hidden>ارتباط گرافیکی موقتاً قطع شد. برای بازیابی صحنه، صفحه را دوباره بارگذاری کنید.</div>
-
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/",
-        "@dimforge/rapier3d-compat": "https://unpkg.com/@dimforge/rapier3d-compat@0.21.0/dist/rapier.mjs"
-      }
-    }
-  </script>
 
   <script type="module">
     const SETTINGS = {
@@ -1674,7 +1689,8 @@
     ];
 
     const FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
-    const toFaDigits = (n) => String(n).replace(/\d/g, (d) => FA_DIGITS[d]);
+    let isEnglish = false;
+    const toFaDigits = (n) => isEnglish ? String(n) : String(n).replace(/\d/g, (d) => FA_DIGITS[d]);
 
     const reducedMotionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
     const compactHeroMQ = window.matchMedia('(max-width: 767px), (pointer: coarse) and (max-height: 480px)');
@@ -1784,7 +1800,7 @@
       toggleBtn.addEventListener('click', () => {
         expanded = !expanded;
         toggleBtn.setAttribute('aria-expanded', String(expanded));
-        toggleBtn.textContent = expanded ? 'نمایش کمتر' : 'مشاهده همه آزمایش‌ها';
+        updateToggle();
         for (let i = 0; i < previewCards.length; i++) {
           const card = previewCards[i];
           card.classList.toggle('is-masked', !expanded);
@@ -1817,7 +1833,7 @@
           if (target) target.focus({ preventScroll: true });
 
           const behavior = reducedMotionMQ.matches ? 'auto' : 'smooth';
-          if (isCompactLayout()) {
+          if (isCompactLayout() || targetId==='home') {
             if (targetId === 'home') document.getElementById('top').scrollIntoView({ behavior });
             else if (target) target.scrollIntoView({ behavior });
           } else if ((targetId === 'about' || targetId === 'tests') && target) {
@@ -1869,7 +1885,7 @@
       }
 
       heading.classList.add('is-animated');
-      for (let i = 0; i < nums.length; i++) nums[i].textContent = '۰';
+      for (let i = 0; i < nums.length; i++) nums[i].textContent = toFaDigits(0);
 
       const headingObserver = new IntersectionObserver((entries) => {
         for (const entry of entries) {
@@ -1888,7 +1904,7 @@
           } else if (!entry.isIntersecting) {
             tilesVisible = false;
             cancelCount();
-            for (let i = 0; i < nums.length; i++) nums[i].textContent = '۰';
+            for (let i = 0; i < nums.length; i++) nums[i].textContent = toFaDigits(0);
           }
         }
       }, { threshold: [0, 0.25] });
@@ -1909,27 +1925,167 @@
     buildCatalog();
     setupHeroLinks();
     setupAboutReveals();
+    const englishTests = [
+      ['Complete blood count (CBC)', 'Red and white blood cells, hemoglobin and platelets.'],
+      ['Lipid panel', 'Total cholesterol, LDL, HDL and triglycerides.'],
+      ['Blood glucose', 'Your glucose level at the time of collection.'],
+      ['Liver function panel', 'Liver enzymes, bilirubin and selected proteins.'],
+      ['Kidney function panel', 'Creatinine, urea and estimated filtration rate.'],
+      ['Thyroid panel', 'TSH and thyroid hormone levels.'],
+      ['Iron studies', 'Serum iron and markers of iron transport.'],
+      ['Hemoglobin A1c', 'Average blood glucose over the past few months.'],
+      ['Vitamin D', 'Measures 25-hydroxyvitamin D in the blood.'],
+      ['Vitamin B12', 'Measures circulating vitamin B12.'],
+      ['C-reactive protein (CRP)', 'A marker of inflammation in the body.'],
+      ['Electrolyte panel', 'Sodium, potassium, chloride and bicarbonate.'],
+      ['Ferritin', 'A protein that reflects the body’s iron stores.'],
+      ['Coagulation tests', 'How long it takes blood to clot.'],
+      ['Folate', 'Measures vitamin B9 in the blood.']
+    ];
+    const translations = {
+      "آزمایشگاه سرا — خانه": "Sera Lab — Home",
+      "منوی اصلی": "Main navigation",
+      "نمونه پروفایل خونی": "Sample blood profile",
+      "آزمایشگاه سرا — بازگشت به بالا": "Sera Lab — Back to top",
+      "فوتر": "Footer",
+      "آزمایشگاه سرا": "Sera Lab",
+      "خانه": "Home",
+      "درباره ما": "About us",
+      "آزمایش‌ها": "Tests",
+      "تماس با ما": "Contact",
+      "علم آشکار می‌کند که": "What can your",
+      "خون شما درباره": "blood reveal about",
+      "سلامتی‌تان چه می‌گوید.": "your health?",
+      "نمونه تحلیل.": "Sample report.",
+      "نگاهی دقیق‌تر به": "A closer look at",
+      "پروفایل خونی شما.": "your blood profile.",
+      "هموگلوبین": "Hemoglobin",
+      "۱۴۲": "142",
+      "گلبول‌های قرمز": "Red blood cells",
+      "۴.۷۲": "4.72",
+      "هماتوکریت": "Hematocrit",
+      "۴۲.۱": "42.1",
+      "پلاکت‌ها": "Platelets",
+      "۲۴۸": "248",
+      "هر نمونه خون داستانی در خود دارد. ما جزئیات آن را شفاف می‌کنیم تا عددهای پشت سلامت روزمره‌تان را بهتر بشناسید.": "Every blood sample tells a story. We explain the numbers behind your everyday health.",
+      "از آزمایش‌های روتین خون تا بررسی‌های تخصصی‌تر، با انتخاب آزمایش درست شروع کنید.": "Start with the right test, from routine blood work to specialist panels.",
+      "گفت‌وگوهای بهتر درباره سلامت از درک دقیق نتایج آزمایش خون خودتان آغاز می‌شود.": "Understanding your results helps you have more informed conversations about your health.",
+      "درباره انتخاب آزمایش خون سؤالی دارید؟ تیم ما کمک می‌کند قدم بعدی را با اطمینان بردارید.": "Unsure which blood test to choose? Our team can help you decide what to do next.",
+      "درباره آزمایشگاه سرا": "About Sera Lab",
+      "ما آزمایش خون شما را شفاف می‌کنیم، از": "We make blood tests easier to understand,",
+      "شاخص‌هایی که به‌طور منظم چک می‌کنید تا": "from the markers you check regularly",
+      "جزئیاتی که می‌خواهید بهتر درکشان کنید.": "to the details you want to explore.",
+      "آزمایش خون": "Blood tests",
+      "مجموعه‌ای از آزمایش‌ها را ببینید؛ از شمارش کامل خون تا کلسترول، قند خون و سطح ویتامین‌ها.": "Explore tests ranging from a complete blood count to cholesterol, glucose and vitamin levels.",
+      "پنل تخصصی": "Specialist panels",
+      "با پنل‌هایی که شاخص‌های مرتبط را کنار هم می‌گذارند، عملکرد تیروئید، کبد و کلیه را دقیق‌تر بررسی کنید.": "Related markers in each panel give a clearer picture of thyroid, liver or kidney function.",
+      "شاخص کلیدی CBC": "Key CBC markers",
+      "شمارش گلبول‌های قرمز و سفید، هموگلوبین و پلاکت‌ها را یک‌جا در شمارش کامل خون ببینید.": "A complete blood count shows red and white blood cell counts, hemoglobin and platelets together.",
+      "آزمایش‌های خون ما": "Our blood tests",
+      "سلامت خون شما": "your blood health",
+      "آزمایش‌های خون موجود در آزمایشگاه سرا را بررسی کنید؛ از شمارش روتین خون تا پنل‌های تیروئید، متابولیسم و بیشتر.": "Explore the tests available at Sera Lab, from routine blood counts to thyroid and metabolic panels.",
+      "مشاهده همه آزمایش‌ها": "View all tests",
+      "عضویت‌های چکاپ": "Checkup plans",
+      "آزمایش خون را بخشی از روتین خود کنید.": "Make blood tests part of your routine.",
+      "چکاپ سالانه را انتخاب کنید یا برای دنبال کردن دقیق‌تر شاخص‌ها، بررسی‌های منظم‌تری داشته باشید.": "Choose an annual checkup or more frequent testing to track changes over time.",
+      "سرا اسنشال": "Sera Essential",
+      "مجموعه‌ای هدفمند از آزمایش‌های خون برای بررسی سالانه شما.": "A focused set of blood tests for your annual checkup.",
+      "شمارش گلبول‌های قرمز": "Red blood cell count",
+      "شمارش گلبول‌های سفید": "White blood cell count",
+      "شمارش پلاکت‌ها": "Platelet count",
+      "پنل چربی خون": "Lipid panel",
+      "قند خون": "Blood glucose",
+      "پنل عملکرد کبد": "Liver function panel",
+      "پنل عملکرد کلیه": "Kidney function panel",
+      "$۱۹": "$19",
+      "/ ماهانه": "/ month",
+      "سؤالات عضویت": "Membership FAQs",
+      "سرا پلاس": "Sera Plus",
+      "پنل جامع‌تر و چکاپ دوم برای دیدن روند تغییر شاخص‌ها در طول زمان.": "A broader panel and a second checkup to track changes over time.",
+      "شمارش کامل خون (CBC)": "Complete blood count (CBC)",
+      "پنل تیروئید": "Thyroid panel",
+      "هموگلوبین A1c": "Hemoglobin A1c",
+      "فریتین": "Ferritin",
+      "ویتامین D": "Vitamin D",
+      "ویتامین B12": "Vitamin B12",
+      "$۳۹": "$39",
+      "پیش از مراجعه.": "Before your visit",
+      "تفاوت پلن اسنشال و پلاس چیست؟": "How do Essential and Plus differ?",
+      "پلن اسنشال شامل یک چکاپ سالانه با مجموعه‌ای هدفمند از آزمایش‌هاست. پلن پلاس دو چکاپ دارد و شاخص‌های تیروئید، قند خون بلندمدت، آهن و ویتامین‌ها را نیز پوشش می‌دهد.": "Essential includes one annual checkup with a focused set of tests. Plus includes two checkups and adds thyroid, long-term blood glucose, iron and vitamin markers.",
+      "هر پلن شامل چه آزمایش‌هایی می‌شود؟": "Which tests does each plan include?",
+      "فهرست دقیق آزمایش‌های هر پلن در بخش بالا نمایش داده شده است و در کاتالوگ آزمایش‌های خون می‌توانید توضیح هر پنل را ببینید.": "The plans above list every included test. See the blood test catalog for a description of each panel.",
+      "چطور برای خون‌گیری آماده شوم؟": "How should I prepare for a blood draw?",
+      "آمادگی لازم بسته به آزمایش‌های انتخابی متفاوت است. پیش از مراجعه، راهنمای نوبت خود را بررسی کنید یا از پذیرش آزمایشگاه بپرسید.": "Preparation depends on your tests. Check your appointment instructions or ask the lab reception team before your visit.",
+      "نتیجه آزمایش کی آماده می‌شود؟": "When will my results be ready?",
+      "زمان آماده‌سازی نتایج بر اساس نوع آزمایش متفاوت است. هنگام ثبت نوبت می‌توانید زمان تقریبی تحویل پنل خود را بپرسید.": "Turnaround times vary by test. Ask for an estimate for your panel when booking your appointment.",
+      "چه کسی می‌تواند در درک نتایج کمکم کند؟": "Who can help me understand my results?",
+      "بهتر است نتایج آزمایش خود را نزد پزشک یا متخصص سلامت ببرید تا در کنار سابقه پزشکی‌تان به‌طور دقیق تفسیر شود.": "Review your results with a doctor or another qualified healthcare professional who can interpret them in the context of your medical history.",
+      "عضویت‌ها": "Memberships",
+      "سؤالات متداول": "FAQs",
+      "ارتباط گرافیکی موقتاً قطع شد. برای بازیابی صحنه، صفحه را دوباره بارگذاری کنید.": "The 3D view is unavailable. Reload the page to try again."
+};
+    const languageButton = document.querySelector('#language');
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    const localized = [];
+    while(walker.nextNode()){
+      const node = walker.currentNode;
+      const fa = node.data.trim();
+      if(Object.hasOwn(translations,fa)) localized.push({node,fa,en:translations[fa]});
+    }
+    const labels = [...document.querySelectorAll('[aria-label]')].map(el=>[el,el.getAttribute('aria-label')]);
+    const faTitle = document.title;
+    const description = document.querySelector('meta[name=description]');
+    const faDescription = description.content;
+    function updateToggle() {
+      const button = document.querySelector('#catalogToggle');
+      const expanded = button.getAttribute('aria-expanded')==='true';
+      button.textContent = isEnglish ? (expanded?'Show fewer tests':'View all tests') :
+        (expanded?'نمایش کمتر':'مشاهده همه آزمایش‌ها');
+    }
+    function setLanguage(en,animate=false) {
+      isEnglish=en;
+      document.documentElement.lang=en?'en':'fa';
+      document.documentElement.dir=en?'ltr':'rtl';
+      document.title=en?'Sera Lab — Blood tests':faTitle;
+      description.content=en?'Explore blood tests, sample results, checkup plans and answers to common questions at Sera Lab.':faDescription;
+      for(const {node,fa,en:english} of localized) node.data=en?english:fa;
+      for(const [el,fa] of labels) if(translations[fa]) el.setAttribute('aria-label',en?translations[fa]:fa);
+      languageButton.textContent=en?'فارسی':'EN';
+      languageButton.lang=en?'fa':'en';
+      languageButton.setAttribute('aria-label',en?'فارسی':'English');
+      const canvas=document.querySelector('#sceneContainer canvas');
+      if(canvas) canvas.setAttribute('aria-label',en?'Animated 3D blood cells':'جریان زنده سه‌بعدی سلول‌های خونی');
+      document.querySelectorAll('.test-body').forEach((el,i)=>{
+        const [title,desc]=(en?englishTests:TESTS_DATA)[i];
+        el.querySelector('h3').textContent=title;
+        el.querySelector('p').textContent=desc;
+      });
+      document.querySelectorAll('.tile-num').forEach(el=>{
+        el.textContent=toFaDigits(el.textContent.replace(/[۰-۹]/g,c=>FA_DIGITS.indexOf(c)));
+      });
+      updateToggle();
+      if(animate && !reducedMotionMQ.matches) {
+        for(const el of document.querySelectorAll('.hero-title span,.hero-notes p,.metric,.sample-card h2,.hero-nav a,.hero-brand span,.section-heading,.test-body,.membership-card h3,.faq-item summary,.tile-copy,.footer-nav a')){
+          const r=el.getBoundingClientRect();
+          if(r.bottom<0 || r.top>innerHeight) continue;
+          el.animate([
+            {opacity:0,translate:'-5px 0',clipPath:'inset(20% 0 42%)'},
+            {opacity:1,translate:'4px 0',clipPath:'inset(0 0 25%)',textShadow:'2px 0 #fa305c,-2px 0 #69d7dc'},
+            {translate:'-2px 0',clipPath:'inset(8% 0 0)'},
+            {translate:'0 0',clipPath:'inset(0)'}
+          ],{duration:280,delay:Math.max(0,r.top)*.15,easing:'steps(8)',fill:'backwards'});
+        }
+      }
+    }
+    try { isEnglish=localStorage.getItem('sera.lang')==='en'; } catch {}
+    setLanguage(isEnglish);
+    languageButton.onclick=()=>{
+      setLanguage(!isEnglish,true);
+      try {localStorage.setItem('sera.lang',document.documentElement.lang);} catch {}
+    };
 
-    // ================= LOADER HELPERS =================
-    const loaderEl = document.getElementById('loader');
-    const loaderIndicator = document.getElementById('loaderIndicator');
-    const loaderPct = document.getElementById('loaderPct');
+
     const toastEl = document.getElementById('toast');
-    let loaderProgress = 0;
-
-    function setLoaderProgress(val) {
-      loaderProgress = Math.max(loaderProgress, Math.min(100, Math.round(val)));
-      loaderPct.textContent = `${toFaDigits(loaderProgress)}٪`;
-    }
-
-    function showLoaderError() {
-      loaderIndicator.remove();
-      const err = document.createElement('p');
-      err.className = 'loader-error';
-      err.textContent = 'راه‌اندازی صحنه سه‌بعدی ناموفق بود. لطفاً صفحه را دوباره بارگذاری کنید.';
-      loaderEl.appendChild(err);
-    }
-
     let toastTimer = 0;
     function showLostContextToast() {
       toastEl.hidden = false;
@@ -1937,43 +2093,12 @@
       toastTimer = setTimeout(() => { toastEl.hidden = true; }, 3200);
     }
 
-    function dismissLoader() {
-      document.body.classList.add('is-scene-ready');
-      loaderEl.classList.add('is-leaving');
-      setTimeout(() => loaderEl.remove(), 500);
-    }
-
-    setLoaderProgress(10);
-
-    // ================= 3D SCENE & PHYSICS =================
     async function initScene() {
-      const loadModule = (spec) => import(/* @vite-ignore */ spec);
-      const [
-        THREE,
-        { EffectComposer },
-        { RenderPass },
-        { BokehPass },
-        { UnrealBloomPass },
-        { ShaderPass },
-        { OutputPass },
-        RAPIERModule,
-      ] = await Promise.all([
-        loadModule('three'),
-        loadModule('three/addons/postprocessing/EffectComposer.js'),
-        loadModule('three/addons/postprocessing/RenderPass.js'),
-        loadModule('three/addons/postprocessing/BokehPass.js'),
-        loadModule('three/addons/postprocessing/UnrealBloomPass.js'),
-        loadModule('three/addons/postprocessing/ShaderPass.js'),
-        loadModule('three/addons/postprocessing/OutputPass.js'),
-        loadModule('@dimforge/rapier3d-compat'),
+      const [THREE, response] = await Promise.all([
+        import('./public/scene/scene.js'), fetch('./public/scene/physics.wasm')
       ]);
-
-      const RAPIER = RAPIERModule.default || RAPIERModule;
-      setLoaderProgress(35);
-
-      await RAPIER.init();
-      setLoaderProgress(60);
-
+      const { EffectComposer, RenderPass, BokehPass, UnrealBloomPass, ShaderPass, OutputPass } = THREE;
+      const RAPIER = await THREE.physics(response);
       const container = document.getElementById('sceneContainer');
       const heroStory = document.getElementById('top');
       const heroFrame = document.getElementById('heroFrame');
@@ -2003,11 +2128,11 @@
       renderer.outputColorSpace = THREE.SRGBColorSpace;
 
       const getTargetPixelRatio = () =>
-        Math.min(window.devicePixelRatio || 1, isSoftwareGl ? 1 : (isCompactLayout() ? 1.35 : C.effects.quality));
+        Math.min(window.devicePixelRatio || 1, isSoftwareGl ? 1 : (isCompactLayout() ? 1.2 : Math.min(1.5,C.effects.quality)));
       renderer.setPixelRatio(getTargetPixelRatio());
 
       const canvas = renderer.domElement;
-      canvas.setAttribute('aria-label', 'جریان زنده سه‌بعدی سلول‌های خونی');
+      canvas.setAttribute('aria-label', isEnglish ? 'Animated 3D blood cells' : 'جریان زنده سه‌بعدی سلول‌های خونی');
       container.appendChild(canvas);
 
       canvas.addEventListener('webglcontextlost', (e) => {
@@ -2894,7 +3019,7 @@
       }
 
       // ================= POST-PROCESSING (OPTIMIZED HALF-RES BLOOM) =================
-      const composer = !isSoftwareGl ? new EffectComposer(renderer) : null;
+      const composer = !isSoftwareGl && !isCompactLayout() ? new EffectComposer(renderer) : null;
       let bokehPass = null, bloomPass = null, gradePass = null;
 
       if (composer) {
@@ -3378,7 +3503,7 @@
 
       // Pre-warm shaders on GPU for instant smooth first frame
       if (!isSoftwareGl) renderer.compile(scene, camera);
-      setLoaderProgress(90);
+
 
       syncMeshes(1);
       updateDust(0);
@@ -3409,6 +3534,15 @@
 
       function tick() {
         const now = performance.now();
+        if (!isHeroVisible()) {
+          frameId = setTimeout(tick, 180);
+          lastTime = now;
+          return;
+        }
+        if (!isSoftwareGl && now-lastTime < (isCompactLayout()?31:15)) {
+          frameId = requestAnimationFrame(tick);
+          return;
+        }
         const rawElapsed = (now - lastTime) / 1000;
         lastTime = now;
         const dt = Math.min(Math.max(rawElapsed, 0), 0.05);
@@ -3444,16 +3578,23 @@
         else frameId = requestAnimationFrame(tick);
       }
 
-      setLoaderProgress(100);
-      dismissLoader();
+
+      document.body.classList.add('is-scene-ready');
       if (isSoftwareGl) afterDraw(tick);
       else frameId = requestAnimationFrame(tick);
     }
 
-    initScene().catch((err) => {
-      console.error('Sera Lab 3D init failed:', err);
-      showLoaderError();
-    });
+    function useStill() {
+      document.getElementById('top').classList.add('static');
+      document.body.classList.remove('is-scene-ready');
+    }
+    if (reducedMotionMQ.matches || navigator.connection?.saveData || !window.WebGL2RenderingContext) {
+      useStill();
+    } else {
+      requestAnimationFrame(()=>requestAnimationFrame(()=>{
+        initScene().catch(err=>{ console.warn('Using still artwork',err); useStill(); });
+      }));
+    }
   </script>
 </body>
 </html>
