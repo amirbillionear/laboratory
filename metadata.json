@@ -1,0 +1,6 @@
+{
+  "name": "Sera Lab — Blood Testing",
+  "description": "Sera Lab. Science reveals what your blood says about your health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

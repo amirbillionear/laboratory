@@ -1,0 +1,3459 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آزمایشگاه سرا — آزمایش خون</title>
+  <meta name="description" content="آزمایشگاه سرا. علم آشکار می‌کند که خون شما درباره سلامتی‌تان چه می‌گوید." />
+  <meta property="og:title" content="آزمایشگاه سرا — آزمایش خون" />
+  <meta property="og:description" content="آزمایشگاه سرا. علم آشکار می‌کند که خون شما درباره سلامتی‌تان چه می‌گوید." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#12080d" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Cpath d='M11.7857 0C16.3223 0 20 3.67766 20 8.21429V20C15.4634 20 11.7857 16.3223 11.7857 11.7857V0Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C24.5366 20 28.2143 23.6777 28.2143 28.2143V40C23.6777 40 20 36.3223 20 31.7857V20Z' fill='%23ffffff'/%3E%3Cpath d='M40 11.7857C40 16.3223 36.3223 20 31.7857 20H20C20 15.4634 23.6777 11.7857 28.2143 11.7857H40Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C20 24.5366 16.3223 28.2143 11.7857 28.2143H0C0 23.6777 3.67766 20 8.21429 20H20Z' fill='%23ffffff'/%3E%3C/svg%3E" />
+
+  <!-- Preload critical self-hosted Persian fonts & preconnect CDN origins -->
+  <link rel="preload" href="/fonts/ModamFaNum-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Peyda-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b2de445b-add2-4504-abe2-a8b91a56c948.webp" as="image" type="image/webp" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+
+  <style>
+    @font-face {
+      font-family: 'ModamFaNum';
+      src: url('/fonts/ModamFaNum-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'ModamFaNum';
+      src: url('/fonts/ModamFaNum-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Peyda';
+      src: url('/fonts/Peyda-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Peyda';
+      src: url('/fonts/Peyda-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Peyda';
+      src: url('/fonts/Peyda-Bold.woff2') format('woff2');
+      font-weight: 700 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @property --arc-angle {
+      syntax: "<angle>";
+      inherits: false;
+      initial-value: -60deg;
+    }
+
+    :root {
+      --red: #e90035;
+      --focus: #eb596e;
+      --surface: #f6f6f7;
+      --ink: #25232a;
+      --hairline: #eae8eb;
+      --hero-ink: #fffdf9;
+      --dark: #11151d;
+      --display: 'ModamFaNum', 'Peyda', Tahoma, sans-serif;
+      --sans: 'Peyda', 'ModamFaNum', Tahoma, sans-serif;
+      --grid-w: min(68vw, 1480px);
+      --section-heading: clamp(38px, 3vw, 64px);
+      --section-copy: clamp(14px, 0.85vw, 16px);
+      --compact-copy: clamp(12.5px, 0.7vw, 14px);
+      --u: calc(100vw / 1944);
+      --gutter: calc(64 * var(--u));
+      --t: clamp(0.68px, calc(100vw / 2284), 1px);
+      --atlas: url("https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b2de445b-add2-4504-abe2-a8b91a56c948.webp");
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      background: #fff;
+      overflow-anchor: none;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar { display: none; }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: var(--sans);
+      overflow-x: clip;
+      overflow-anchor: none;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    [hidden] { display: none !important; }
+
+    button:focus-visible,
+    summary:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 4px;
+    }
+
+    h1, h2, h3, p, ul, dl, dd, dt { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    .kicker {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0;
+      line-height: 1.4;
+      color: var(--red);
+    }
+
+    .section-heading {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: var(--section-heading);
+      line-height: 1.24;
+      letter-spacing: 0;
+    }
+
+    /* ================= HERO (DESKTOP RTL) ================= */
+    .hero-story {
+      position: relative;
+      height: 240vh;
+      background: #fff;
+    }
+
+    .hero-pin {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .hero-frame {
+      --frame-inset: 0px;
+      --scene-scale: 1;
+      --content-scale: 1;
+      position: absolute;
+      inset: var(--frame-inset);
+      overflow: hidden;
+      isolation: isolate;
+      background: var(--dark);
+    }
+
+    .scene-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100vw;
+      height: 100vh;
+      transform: translate(-50%, -50%) scale(var(--scene-scale));
+      transform-origin: center center;
+      z-index: 1;
+      will-change: transform;
+    }
+
+    .scene-container canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-ui {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      color: var(--hero-ink);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 600ms ease;
+      transform: scale(var(--content-scale));
+      transform-origin: center center;
+      will-change: transform, opacity;
+    }
+
+    body.is-scene-ready .hero-ui { opacity: 1; }
+
+    .hero-ui a,
+    .hero-ui h1,
+    .hero-ui .sample-card,
+    .hero-ui .hero-notes p { pointer-events: auto; }
+
+    .hero-brand {
+      position: absolute;
+      top: 5.4vh;
+      right: var(--gutter);
+      display: inline-flex;
+      align-items: center;
+      gap: calc(20 * var(--u));
+      color: var(--hero-ink);
+      text-decoration: none;
+    }
+
+    .hero-brand:focus-visible,
+    .hero-nav a:focus-visible {
+      outline: 2px solid #f78499;
+      outline-offset: 5px;
+    }
+
+    .hero-brand img {
+      width: calc(54 * var(--u));
+      height: calc(54 * var(--u));
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .hero-brand span {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: calc(32 * var(--u));
+      line-height: 1.1;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+
+    .hero-intro {
+      position: absolute;
+      right: var(--gutter);
+      top: 32vh;
+      text-align: right;
+    }
+
+    .hero-nav {
+      display: inline-flex;
+      align-items: center;
+      padding: calc(4 * var(--u));
+      background: var(--hero-ink);
+      border-radius: calc(24 * var(--u)) 0 0 calc(24 * var(--u));
+    }
+
+    .hero-nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: calc(34 * var(--u));
+      padding: 0 calc(15 * var(--u));
+      border-radius: calc(19 * var(--u)) 0 0 calc(19 * var(--u));
+      color: #242022;
+      font-family: var(--sans);
+      font-weight: 500;
+      font-size: clamp(12px, calc(13.5 * var(--u)), 15px);
+      line-height: 1.2;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 180ms ease, background-color 180ms ease;
+    }
+
+    .hero-nav a:hover {
+      color: #db002e;
+      background: #f1e8e9;
+    }
+
+    .hero-nav a[aria-current="location"] {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .hero-title {
+      margin-top: calc(38 * var(--u));
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(44px, calc(74 * var(--u)), 84px);
+      line-height: 1.18;
+      letter-spacing: 0;
+      text-shadow: 0 2px 20px rgb(20 0 8 / 24%);
+    }
+
+    .hero-title span {
+      display: block;
+      white-space: nowrap;
+    }
+
+    /* Sample Card */
+    .sample-card {
+      position: absolute;
+      top: 5.4vh;
+      left: var(--gutter);
+      width: calc(396 * var(--u));
+      min-width: 290px;
+      height: calc(500 * var(--u));
+      min-height: 390px;
+      padding: calc(32 * var(--u));
+      border-radius: calc(40 * var(--u));
+      overflow: hidden;
+      border: 1px solid rgb(242 254 255 / 26%);
+      background: linear-gradient(
+        135deg,
+        rgb(216 240 241 / 35%) 0%,
+        rgb(218 235 239 / 18%) 58%,
+        rgb(191 221 227 / 34%) 100%
+      );
+      box-shadow:
+        inset 0 0 38px rgb(237 255 255 / 38%),
+        0 12px 46px rgb(9 25 33 / 10%);
+      backdrop-filter: blur(36px) saturate(0.75);
+      -webkit-backdrop-filter: blur(36px) saturate(0.75);
+      text-align: right;
+    }
+
+    .sample-card h2 {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(19px, calc(25 * var(--u)), 28px);
+      line-height: 1.28;
+      letter-spacing: 0;
+      text-shadow: 0 1px 8px rgb(14 35 43 / 14%);
+    }
+
+    .sample-card h2 span { display: block; }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: calc(22 * var(--u));
+      column-gap: calc(20 * var(--u));
+      margin-top: calc(34 * var(--u));
+    }
+
+    .metric dt {
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: clamp(11px, calc(12 * var(--u)), 13px);
+      line-height: 1.4;
+      color: rgb(255 253 249 / 90%);
+    }
+
+    .metric dd {
+      margin-top: calc(6 * var(--u));
+      display: flex;
+      align-items: baseline;
+      gap: calc(6 * var(--u));
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(24px, calc(33 * var(--u)), 36px);
+      line-height: 1.1;
+      letter-spacing: 0;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--hero-ink);
+    }
+
+    .metric dd .unit {
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: clamp(10px, calc(10.5 * var(--u)), 12px);
+      color: rgb(255 253 249 / 66%);
+      white-space: nowrap;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .spectrum {
+      position: absolute;
+      left: calc(32 * var(--u));
+      right: calc(32 * var(--u));
+      bottom: calc(32 * var(--u));
+      height: calc(126 * var(--u));
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+      overflow: hidden;
+      direction: ltr;
+    }
+
+    .spectrum-bar {
+      width: 1px;
+      height: 100%;
+      flex-shrink: 0;
+      transform-origin: bottom center;
+      background: linear-gradient(
+        to top,
+        rgb(255 255 255 / 88%) 0%,
+        rgb(255 255 255 / 88%) 49%,
+        transparent 49%,
+        transparent 51%,
+        rgb(255 255 255 / 42%) 51%,
+        rgb(255 255 255 / 42%) 100%
+      );
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      will-change: transform, opacity;
+    }
+
+    .spectrum-bar.is-peak {
+      background: linear-gradient(
+        to top,
+        rgb(255 255 255 / 85%) 0%,
+        rgb(255 255 255 / 85%) 73%,
+        transparent 73%,
+        transparent 75%,
+        #fff 75%,
+        #fff 100%
+      );
+    }
+
+    .spectrum-scan {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: calc(18 * var(--u));
+      background: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 14%) 50%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 30%, #000 100%);
+      mask-image: linear-gradient(to bottom, transparent 0%, #000 30%, #000 100%);
+      pointer-events: none;
+      animation: spectrumScanDesktop 5.6s linear infinite;
+    }
+
+    @keyframes spectrumScanDesktop {
+      0% { transform: translateX(calc(-18 * var(--u))); opacity: 0; }
+      12%, 88% { opacity: 1; }
+      100% { transform: translateX(calc(332 * var(--u))); opacity: 0; }
+    }
+
+    @keyframes spectrumScanCompact {
+      0% { transform: translateX(-18px); opacity: 0; }
+      12%, 88% { opacity: 1; }
+      100% { transform: translateX(calc(100cqw + 18px)); opacity: 0; }
+    }
+
+    /* Hero Notes */
+    .hero-notes {
+      position: absolute;
+      bottom: calc(40 * var(--u));
+      left: var(--gutter);
+      right: var(--gutter);
+      display: grid;
+      grid-template-columns: calc(220 * var(--u)) calc(210 * var(--u)) calc(210 * var(--u)) 1fr calc(270 * var(--u));
+      column-gap: calc(72 * var(--u));
+      align-items: start;
+    }
+
+    .hero-notes p {
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: var(--section-copy);
+      line-height: 1.7;
+      color: rgb(255 253 249 / 90%);
+      text-shadow: 0 1px 10px rgb(0 0 0 / 35%);
+      transition: color 180ms ease, text-shadow 180ms ease;
+    }
+
+    .hero-notes p.note-contact {
+      grid-column: 5;
+      text-align: left;
+    }
+
+    .hero-notes p.is-highlighted {
+      color: #fff;
+      text-shadow: 0 0 14px rgb(255 198 212 / 90%);
+    }
+
+    .hero-focus-anchor {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 1px;
+      height: 1px;
+      outline: none;
+    }
+
+    /* ================= ABOUT ================= */
+    .about {
+      background: #fff;
+      color: var(--ink);
+      padding: 15vh 0 8vh;
+      text-align: center;
+    }
+
+    .about .kicker { margin-bottom: 18px; }
+
+    .about-heading {
+      width: min(90vw, 1280px);
+      margin: 0 auto;
+    }
+
+    .about-heading .reveal-line { display: block; }
+
+    .about-heading.is-animated .reveal-line {
+      opacity: 0;
+      transform: translateY(0.3em);
+      transition: opacity 700ms cubic-bezier(0.2, 0.65, 0.25, 1),
+                  transform 700ms cubic-bezier(0.2, 0.65, 0.25, 1);
+    }
+
+    .about-heading.is-animated .reveal-line:nth-child(2) { transition-delay: 140ms; }
+    .about-heading.is-animated .reveal-line:nth-child(3) { transition-delay: 280ms; }
+
+    .about-heading.is-animated.is-visible .reveal-line {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .about-tiles {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      width: var(--grid-w);
+      margin: clamp(46px, 5.5vw, 88px) auto 0;
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      overflow: hidden;
+      text-align: right;
+    }
+
+    .about-tile {
+      --tile-pad: clamp(22px, 2.2vw, 36px);
+      position: relative;
+      min-height: clamp(250px, 24vw, 390px);
+      padding: var(--tile-pad);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      isolation: isolate;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .about-tile + .about-tile {
+      border-right: 1px dashed var(--hairline);
+    }
+
+    .tile-glow {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 420ms ease;
+      background-image:
+        radial-gradient(ellipse 85% 31% at 22% 6%, #fff 0%, #fff 51%, transparent 100%),
+        radial-gradient(ellipse 109% 36% at 26% 100%, #fff 0%, #fff 53%, transparent 100%),
+        radial-gradient(ellipse 100% 23% at 110% 44%, #fff 0%, #fff 16%, rgb(255 255 255 / 64%) 36%, transparent 72%),
+        radial-gradient(ellipse 105% 32% at 114% 62%, #850024 0%, #850024 24%, transparent 79%),
+        radial-gradient(ellipse 78% 72% at 62% 52%, #e90035 0%, #e90035 36%, #fff 85%);
+      background-size: 100% 100%, 100% 100%, 135% 135%, 143% 144%, 110% 120%;
+      background-position: 0 0, 0 0, 80% 44%, 80% 20%, 45% 45%;
+      background-repeat: no-repeat;
+    }
+
+    @keyframes tileGlowDrift {
+      0% { background-position: 0 0, 0 0, 80% 44%, 80% 20%, 45% 45%; }
+      50% { background-position: 0 0, 0 0, 100% 96%, 37% 24%, 65% 30%; }
+      100% { background-position: 0 0, 0 0, 58% 4%, 98% 86%, 28% 70%; }
+    }
+
+    .tile-scan {
+      position: absolute;
+      top: 36%;
+      left: var(--tile-pad);
+      width: 48%;
+      height: 25%;
+      z-index: 1;
+      opacity: 0;
+      pointer-events: none;
+      color: #fff;
+      transition: opacity 320ms ease;
+    }
+
+    .tile-ruler {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 7px;
+      border-top: 1px solid #fff;
+      opacity: 0.44;
+      background-image:
+        repeating-linear-gradient(to right, #fff 0 1px, transparent 1px 20px),
+        repeating-linear-gradient(to right, #fff 0 1px, transparent 1px 5px);
+      background-size: 100% 7px, 100% 3px;
+      background-repeat: no-repeat;
+    }
+
+    .tile-crosshair {
+      position: absolute;
+      top: 43%; left: 16%;
+      width: 24px; height: 24px;
+      transform: translate(-50%, -50%);
+      opacity: 0.58;
+    }
+
+    .tile-crosshair::before,
+    .tile-crosshair::after {
+      content: "";
+      position: absolute;
+      background: #fff;
+    }
+
+    .tile-crosshair::before { left: 0; right: 0; top: 50%; height: 1px; transform: translateY(-50%); }
+    .tile-crosshair::after { top: 0; bottom: 0; left: 50%; width: 1px; transform: translateX(-50%); }
+
+    .tile-crosshair span {
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 12px; height: 12px;
+      border: 1px solid #fff;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .tile-readout {
+      position: absolute;
+      left: 0; bottom: 0;
+      direction: ltr;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 600;
+      font-size: 10px;
+      line-height: 1.45;
+      letter-spacing: 0.12em;
+      opacity: 0.72;
+      white-space: nowrap;
+    }
+
+    .tile-scan-line {
+      position: absolute;
+      left: 0; right: 0; top: 10%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, #fff 20%, #fff 80%, transparent 100%);
+      opacity: 0;
+    }
+
+    @keyframes tileScanSweep {
+      0% { top: 10%; opacity: 0; }
+      18%, 72% { opacity: 0.42; }
+      85%, 100% { top: 94%; opacity: 0; }
+    }
+
+    @media (hover: hover) {
+      .about-tile:hover .tile-glow {
+        opacity: 1;
+        animation: tileGlowDrift 10s ease-in-out infinite alternate;
+      }
+      .about-tile:hover .tile-scan { opacity: 0.8; }
+      .about-tile:hover .tile-scan-line { animation: tileScanSweep 4s ease-in-out infinite; }
+    }
+
+    .tile-top, .tile-copy { position: relative; z-index: 2; }
+    .tile-top { display: flex; align-items: flex-start; gap: 10px; }
+
+    .tile-num {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(60px, 5.2vw, 102px);
+      line-height: 0.95;
+      letter-spacing: 0;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+
+    .about-tile:first-child .tile-num { min-width: 1.6ch; }
+
+    .tile-unit {
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: clamp(12px, 0.85vw, 15px);
+      line-height: 1.35;
+      padding-top: 0.4em;
+    }
+
+    .tile-copy {
+      max-width: 34ch;
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: var(--section-copy);
+      line-height: 1.7;
+    }
+
+    /* ================= CATALOG ================= */
+    .catalog {
+      background: #fff;
+      color: var(--ink);
+      padding: 8vh 0;
+      text-align: center;
+      overflow-x: clip;
+    }
+
+    .catalog-intro {
+      position: relative;
+      width: var(--grid-w);
+      margin: 0 auto;
+      padding-top: calc(150 * var(--t));
+    }
+
+    .catalog-arc {
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: calc(200 * var(--t));
+      pointer-events: none;
+      direction: ltr;
+    }
+
+    .atlas-icon {
+      background-color: #ede8ea;
+      background-image: var(--atlas);
+      background-size: 400% 400%;
+      background-repeat: no-repeat;
+    }
+
+    .arc-tile {
+      position: absolute;
+      width: calc(80 * var(--t));
+      height: calc(80 * var(--t));
+      border-radius: 20%;
+      left: calc(50% + 51% * sin(var(--arc-angle)));
+      top: calc(490 * var(--t) * (1 - cos(var(--arc-angle))));
+      transform: translateX(-50%) rotate(calc(0.8 * var(--arc-angle)));
+      animation: arcOrbit 24.5s linear infinite;
+      will-change: transform, opacity, left, top;
+    }
+
+    @keyframes arcOrbit {
+      0% { --arc-angle: -60deg; opacity: 0; }
+      20%, 80% { opacity: 1; }
+      100% { --arc-angle: 60deg; opacity: 0; }
+    }
+
+    .catalog-intro .kicker { position: relative; z-index: 1; margin-bottom: calc(14 * var(--t)); }
+    .catalog-intro h2 { position: relative; z-index: 1; }
+    .catalog-intro h2 span { display: block; }
+
+    .catalog-intro p {
+      position: relative;
+      z-index: 1;
+      max-width: 54ch;
+      margin: calc(21 * var(--t)) auto 0;
+      color: #5e5b67;
+      font-size: var(--section-copy);
+      line-height: 1.7;
+    }
+
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(8px, 0.5vw, 12px);
+      width: var(--grid-w);
+      margin: calc(48 * var(--t)) auto 0;
+      text-align: right;
+    }
+
+    .test-card {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: clamp(10px, 0.6vw, 14px);
+      padding: 10px 12px;
+      min-height: calc(74 * var(--t));
+      border-radius: 16px;
+      background: var(--surface);
+    }
+
+    .test-card.is-masked {
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgb(0 0 0 / 45%) 38%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 0%, rgb(0 0 0 / 45%) 38%, transparent 100%);
+    }
+
+    .test-icon {
+      width: clamp(40px, 2.5vw, 56px);
+      height: clamp(40px, 2.5vw, 56px);
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .test-body h3 {
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: var(--compact-copy);
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .test-body p {
+      margin-top: 3px;
+      font-family: var(--sans);
+      font-weight: 400;
+      font-size: var(--compact-copy);
+      line-height: 1.55;
+      color: #565360;
+    }
+
+    .catalog-toggle-wrap {
+      margin-top: calc(45 * var(--t));
+      display: flex;
+      justify-content: center;
+    }
+
+    .catalog-toggle {
+      appearance: none;
+      border: 0;
+      background: #000;
+      color: #fff;
+      font-family: var(--sans);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background-color 180ms ease;
+    }
+
+    .catalog-toggle:hover { background: #262626; }
+
+    /* ================= MEMBERSHIPS ================= */
+    .memberships {
+      background: var(--surface);
+      color: var(--ink);
+      padding-top: calc(8vh - 32px);
+      padding-bottom: 8vh;
+    }
+
+    .memberships-header {
+      width: var(--grid-w);
+      margin: 0 auto clamp(32px, 4vw, 60px);
+      text-align: center;
+    }
+
+    .memberships-header .kicker { margin-bottom: 18px; }
+    .memberships-header h2 { text-wrap: balance; }
+
+    .memberships-lead {
+      max-width: 36rem;
+      margin: 16px auto 0;
+      color: #625b62;
+      font-size: var(--section-copy);
+      line-height: 1.7;
+    }
+
+    .membership-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: calc(0.72 * var(--grid-w));
+      gap: calc(0.75 * clamp(16px, 2vw, 30px));
+      margin: 0 auto;
+    }
+
+    .membership-card {
+      --card-border: #e7e0e2;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: right;
+      min-height: 410px;
+      padding: clamp(24px, 3vw, 48px);
+      border-radius: 16px;
+      border: 1px solid var(--card-border);
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .membership-card h3 {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(32px, 2.4vw, 46px);
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    .membership-desc {
+      max-width: 37ch;
+      margin: 12px 0 22px;
+      color: #625b62;
+      font-size: var(--section-copy);
+      line-height: 1.65;
+    }
+
+    .membership-list {
+      width: 100%;
+      border-top: 1px solid var(--card-border);
+      padding-top: 20px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: var(--section-copy);
+      line-height: 1.5;
+    }
+
+    .membership-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .membership-list li::before {
+      content: "";
+      width: 9px;
+      height: 5px;
+      flex-shrink: 0;
+      border-left: 1.5px solid var(--red);
+      border-bottom: 1.5px solid var(--red);
+      transform: rotate(-45deg) translateY(-1px);
+    }
+
+    .membership-footer {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .membership-price {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .membership-price strong {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(40px, 2.8vw, 58px);
+      line-height: 1.05;
+      letter-spacing: 0;
+      font-variant-numeric: lining-nums tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .membership-price span {
+      color: #625b62;
+      font-size: var(--section-copy);
+      line-height: 1.5;
+    }
+
+    .membership-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 45px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-family: var(--sans);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fff;
+      transition: background-color 180ms ease;
+      white-space: nowrap;
+    }
+
+    .membership-cta:hover { background: #4a3c46; }
+
+    .membership-card.is-featured {
+      --card-border: rgb(255 255 255 / 22%);
+      background-color: var(--red);
+      background-image: radial-gradient(ellipse at 0% 110%, #ff91ac 0%, transparent 68%);
+      color: #fff;
+    }
+
+    .membership-card.is-featured .membership-desc,
+    .membership-card.is-featured .membership-price span { color: #fff; }
+
+    .membership-card.is-featured .membership-list li::before {
+      border-left-color: #fff;
+      border-bottom-color: #fff;
+    }
+
+    .membership-card.is-featured .membership-cta { background: #fff; color: var(--ink); }
+    .membership-card.is-featured .membership-cta:hover { background: #f8f6f6; }
+
+    /* ================= FAQ ================= */
+    .faq {
+      width: var(--grid-w);
+      margin: 0 auto;
+      padding: 8vh 0;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: clamp(36px, 7vw, 120px);
+      align-items: start;
+      background: #fff;
+      color: var(--ink);
+      text-align: right;
+    }
+
+    .faq h2 { max-width: 12ch; }
+    .faq-list { border-top: 1px solid var(--hairline); }
+    .faq-item { border-bottom: 1px solid var(--hairline); }
+
+    .faq-item summary {
+      position: relative;
+      padding: 24px 0 24px 40px;
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: var(--section-copy);
+      line-height: 1.6;
+      cursor: pointer;
+      list-style: none;
+      color: var(--ink);
+      transition: color 180ms ease;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item summary::before,
+    .faq-item summary::after {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 50%;
+      width: 14px;
+      height: 1px;
+      background: currentColor;
+      transform: translateY(-50%);
+    }
+
+    .faq-item summary::after { transform: translateY(-50%) rotate(90deg); }
+    .faq-item[open] summary::after { display: none; }
+    .faq-item summary:hover,
+    .faq-item[open] summary { color: #aa002c; }
+
+    .faq-answer {
+      max-width: 65ch;
+      margin: -4px 0 24px 40px;
+      color: #5e5b67;
+      font-size: var(--section-copy);
+      line-height: 1.75;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      width: var(--grid-w);
+      margin: 0 auto;
+      border-top: 1px solid var(--hairline);
+      padding: 24px 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      color: var(--ink);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .footer-brand img {
+      width: 24px;
+      height: 24px;
+      filter: brightness(0);
+      display: block;
+    }
+
+    .footer-brand span {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      align-items: center;
+    }
+
+    .footer-nav a {
+      font-family: var(--sans);
+      font-size: 13.5px;
+      color: var(--ink);
+      text-decoration: none;
+      transition: color 180ms ease;
+    }
+
+    .footer-nav a:hover,
+    .footer-brand:hover { color: var(--red); }
+
+    /* ================= LOADER & TOAST ================= */
+    .loader {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      background: var(--dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 1;
+      transition: opacity 450ms ease;
+    }
+
+    .loader.is-leaving { opacity: 0; pointer-events: none; }
+
+    .loader-indicator {
+      position: relative;
+      width: 72px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .loader-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px solid #5a2332;
+      border-top: 2px solid #f0677e;
+      animation: loaderSpin 900ms linear infinite;
+    }
+
+    @keyframes loaderSpin { to { transform: rotate(360deg); } }
+
+    .loader-pct {
+      color: var(--hero-ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .loader-error {
+      color: #efcbd5;
+      font-family: var(--sans);
+      font-size: 15px;
+      text-align: center;
+      max-width: 36ch;
+      line-height: 1.7;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 27px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 40;
+      background: rgb(23 17 28 / 94%);
+      color: #e1cadb;
+      font-family: var(--sans);
+      font-size: 12.5px;
+      line-height: 1.5;
+      padding: 10px 16px;
+      border-radius: 9px;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      pointer-events: none;
+    }
+
+    /* ================= COMPACT HERO ================= */
+    @media (max-width: 767px), (pointer: coarse) and (max-height: 480px) {
+      :root {
+        --m-gutter: clamp(16px, 5vw, 24px);
+        --stage-h: max(520px, 82svh);
+      }
+
+      .hero-story { height: auto; background: #12080d; }
+      .hero-pin, .hero-frame { position: static; inset: auto; height: auto; overflow: visible; background: transparent; }
+
+      .scene-container {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: var(--stage-h);
+        transform: none;
+        will-change: auto;
+        background: radial-gradient(ellipse at 63% 64%, #773044 0%, #311524 43%, #12080d 78%);
+      }
+
+      .scene-container::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(
+          to bottom,
+          rgb(18 8 13 / 76%) 0%,
+          rgb(18 8 13 / 12%) 50%,
+          transparent 75%,
+          #12080d 100%
+        );
+      }
+
+      .hero-ui {
+        position: relative;
+        opacity: 1 !important;
+        transform: none !important;
+        will-change: auto;
+        padding: var(--stage-h) var(--m-gutter) 30px;
+      }
+
+      .hero-brand {
+        position: absolute;
+        top: 12px;
+        right: var(--m-gutter);
+        min-height: 44px;
+        gap: 10px;
+      }
+
+      .hero-brand img { width: 34px; height: 34px; }
+      .hero-brand span { font-size: 24px; }
+
+      .hero-intro {
+        position: absolute;
+        top: 64px;
+        right: var(--m-gutter);
+        left: var(--m-gutter);
+      }
+
+      .hero-nav { padding: 3px; border-radius: 24px 0 0 24px; }
+
+      .hero-nav a {
+        min-height: 44px;
+        padding: 0 clamp(10px, 3vw, 16px);
+        border-radius: 21px 0 0 21px;
+        font-size: 13px;
+      }
+
+      .hero-title {
+        max-width: 14ch;
+        margin-top: 22px;
+        font-size: clamp(34px, 9.5vw, 54px);
+        line-height: 1.24;
+        text-wrap: balance;
+        text-shadow: 0 2px 18px rgb(20 0 8 / 60%);
+      }
+
+      .hero-title span { display: inline; white-space: normal; }
+      .hero-title span + span::before { content: " "; }
+
+      .sample-card {
+        position: relative;
+        top: auto; left: auto;
+        width: 100%; min-width: 0;
+        height: auto; min-height: 0;
+        padding: 22px;
+        border-radius: 20px;
+        background: linear-gradient(145deg, #4b2f3d 0%, #241722 62%, #3b2c35 100%);
+        box-shadow: inset 0 0 38px rgb(237 255 255 / 12%);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+      }
+
+      .sample-card h2 { font-size: 24px; line-height: 1.3; }
+      .metrics { gap: 18px 12px; margin-top: 22px; }
+      .metric dt { font-size: 12px; }
+      .metric dd { margin-top: 5px; font-size: 26px; gap: 5px; }
+      .metric dd .unit { font-size: 11px; color: rgb(255 253 249 / 76%); }
+
+      .spectrum {
+        position: relative;
+        left: auto; right: auto; bottom: auto;
+        height: 62px;
+        margin-top: 16px;
+        container-type: inline-size;
+      }
+
+      .spectrum-scan { width: 18px; animation-name: spectrumScanCompact; }
+
+      .hero-notes {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 16px;
+        margin-top: 24px;
+      }
+
+      .hero-notes p { font-size: 14.5px; line-height: 1.7; }
+      .hero-notes p.note-contact { grid-column: auto; text-align: right; }
+    }
+
+    /* ================= MOBILE SECTION RULES (<= 767px) ================= */
+    @media (max-width: 767px) {
+      :root {
+        --m-gutter: clamp(16px, 5vw, 24px);
+        --grid-w: calc(100% - 2 * var(--m-gutter));
+        --section-heading: clamp(28px, 7.5vw, 44px);
+        --section-copy: 14.5px;
+        --compact-copy: 13.5px;
+      }
+
+      .about-heading { width: var(--grid-w); line-height: 1.32; text-wrap: balance; }
+      .about-heading .reveal-line { display: inline; }
+      .about-heading .reveal-line + .reveal-line::before { content: " "; }
+
+      .about-tiles { grid-template-columns: 1fr; margin-top: 34px; }
+      .about-tile { --tile-pad: 24px; min-height: 180px; gap: 20px; padding: 24px; }
+      .about-tile + .about-tile { border-right: 0; border-top: 1px dashed var(--hairline); }
+      .tile-num { font-size: 58px; }
+
+      @media (hover: none) {
+        .about-tile:first-child .tile-glow { opacity: 1; }
+        .about-tile:first-child .tile-scan { opacity: 0.65; }
+      }
+
+      .catalog-intro { padding-top: 105px; }
+      .arc-tile {
+        width: clamp(29px, 8vw, 48px);
+        height: clamp(29px, 8vw, 48px);
+        left: calc(50% + 44% * sin(var(--arc-angle)));
+        top: calc(110px * (1 - cos(var(--arc-angle))));
+      }
+
+      .test-grid { grid-template-columns: 1fr; margin-top: 28px; }
+      .test-card { padding: 10px 12px; }
+      .test-icon { width: 44px; height: 44px; }
+      .catalog-toggle { min-height: 44px; }
+
+      .memberships-header .kicker { margin-bottom: 12px; }
+      .membership-grid { grid-template-columns: 1fr; width: var(--grid-w); gap: 16px; }
+      .membership-card { min-height: auto; padding: 24px; }
+      .membership-footer, .membership-cta { width: 100%; }
+
+      .faq { grid-template-columns: 1fr; gap: 24px; }
+      .faq h2 { max-width: none; }
+      .faq-item summary { padding: 18px 0 18px 32px; }
+      .faq-answer { margin: 0 0 18px 24px; }
+
+      .site-footer { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .footer-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+    }
+
+    /* ================= REDUCED MOTION ================= */
+    @media (prefers-reduced-motion: reduce) {
+      .loader-ring,
+      .spectrum-bar,
+      .spectrum-scan,
+      .tile-glow,
+      .tile-scan-line,
+      .arc-tile { animation: none !important; will-change: auto; }
+
+      .spectrum-bar { transform: scaleY(var(--level0, 0.5)); opacity: 0.8; }
+      .spectrum-scan { display: none; }
+
+      .about-heading.is-animated .reveal-line {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .arc-tile {
+        left: var(--static-left);
+        top: var(--static-top);
+        transform: translateX(-50%) rotate(var(--static-rot));
+        opacity: var(--static-opacity);
+      }
+
+      @media (max-width: 767px) {
+        .arc-tile { top: var(--static-top-m); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Story -->
+  <section class="hero-story" id="top">
+    <div class="hero-pin">
+      <div class="hero-frame" id="heroFrame">
+        <div class="scene-container" id="sceneContainer"></div>
+        <div class="hero-ui" id="heroUi">
+          <div id="home" class="hero-focus-anchor" tabindex="-1" aria-label="خانه"></div>
+          <a href="#home" class="hero-brand" data-hero-link aria-label="آزمایشگاه سرا — خانه">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Cpath d='M11.7857 0C16.3223 0 20 3.67766 20 8.21429V20C15.4634 20 11.7857 16.3223 11.7857 11.7857V0Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C24.5366 20 28.2143 23.6777 28.2143 28.2143V40C23.6777 40 20 36.3223 20 31.7857V20Z' fill='%23ffffff'/%3E%3Cpath d='M40 11.7857C40 16.3223 36.3223 20 31.7857 20H20C20 15.4634 23.6777 11.7857 28.2143 11.7857H40Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C20 24.5366 16.3223 28.2143 11.7857 28.2143H0C0 23.6777 3.67766 20 8.21429 20H20Z' fill='%23ffffff'/%3E%3C/svg%3E" alt="" width="54" height="54" loading="eager" decoding="async" />
+            <span>آزمایشگاه سرا</span>
+          </a>
+
+          <div class="hero-intro">
+            <nav class="hero-nav" aria-label="منوی اصلی">
+              <a href="#home" data-hero-link aria-current="location">خانه</a>
+              <a href="#about" data-hero-link>درباره ما</a>
+              <a href="#tests" data-hero-link>آزمایش‌ها</a>
+              <a href="#contact" data-hero-link>تماس با ما</a>
+            </nav>
+            <h1 class="hero-title">
+              <span>علم آشکار می‌کند که</span>
+              <span>خون شما درباره</span>
+              <span>سلامتی‌تان چه می‌گوید.</span>
+            </h1>
+          </div>
+
+          <aside class="sample-card" aria-label="نمونه پروفایل خونی">
+            <h2>
+              <span>نمونه تحلیل.</span>
+              <span>نگاهی دقیق‌تر به</span>
+              <span>پروفایل خونی شما.</span>
+            </h2>
+            <dl class="metrics">
+              <div class="metric">
+                <dt>هموگلوبین</dt>
+                <dd>۱۴۲<span class="unit">g/L</span></dd>
+              </div>
+              <div class="metric">
+                <dt>گلبول‌های قرمز</dt>
+                <dd>۴.۷۲<span class="unit">×10¹²/L</span></dd>
+              </div>
+              <div class="metric">
+                <dt>هماتوکریت</dt>
+                <dd>۴۲.۱<span class="unit">%</span></dd>
+              </div>
+              <div class="metric">
+                <dt>پلاکت‌ها</dt>
+                <dd>۲۴۸<span class="unit">×10⁹/L</span></dd>
+              </div>
+            </dl>
+            <div class="spectrum" id="spectrum" aria-hidden="true">
+              <div class="spectrum-scan"></div>
+            </div>
+          </aside>
+
+          <div class="hero-notes">
+            <p>هر نمونه خون داستانی در خود دارد. ما جزئیات آن را شفاف می‌کنیم تا عددهای پشت سلامت روزمره‌تان را بهتر بشناسید.</p>
+            <p>از آزمایش‌های روتین خون تا بررسی‌های تخصصی‌تر، با انتخاب آزمایش درست شروع کنید.</p>
+            <p>گفت‌وگوهای بهتر درباره سلامت از درک دقیق نتایج آزمایش خون خودتان آغاز می‌شود.</p>
+            <p class="note-contact" id="contact" tabindex="-1">درباره انتخاب آزمایش خون سؤالی دارید؟ تیم ما کمک می‌کند قدم بعدی را با اطمینان بردارید.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" tabindex="-1">
+    <p class="kicker">درباره آزمایشگاه سرا</p>
+    <h2 class="section-heading about-heading" id="aboutHeading">
+      <span class="reveal-line">ما آزمایش خون شما را شفاف می‌کنیم، از</span>
+      <span class="reveal-line">شاخص‌هایی که به‌طور منظم چک می‌کنید تا</span>
+      <span class="reveal-line">جزئیاتی که می‌خواهید بهتر درکشان کنید.</span>
+    </h2>
+    <div class="about-tiles" id="aboutTiles">
+      <article class="about-tile">
+        <div class="tile-glow" aria-hidden="true"></div>
+        <div class="tile-scan" aria-hidden="true">
+          <div class="tile-ruler"></div>
+          <div class="tile-crosshair"><span></span></div>
+          <div class="tile-scan-line"></div>
+          <div class="tile-readout">01 / +0.42 −0.16</div>
+        </div>
+        <div class="tile-top">
+          <span class="tile-num" data-target="15">۱۵</span>
+          <span class="tile-unit">آزمایش خون</span>
+        </div>
+        <p class="tile-copy">مجموعه‌ای از آزمایش‌ها را ببینید؛ از شمارش کامل خون تا کلسترول، قند خون و سطح ویتامین‌ها.</p>
+      </article>
+      <article class="about-tile">
+        <div class="tile-glow" aria-hidden="true"></div>
+        <div class="tile-scan" aria-hidden="true">
+          <div class="tile-ruler"></div>
+          <div class="tile-crosshair"><span></span></div>
+          <div class="tile-scan-line"></div>
+          <div class="tile-readout">02 / +0.36 +0.08</div>
+        </div>
+        <div class="tile-top">
+          <span class="tile-num" data-target="3">۳</span>
+          <span class="tile-unit">پنل تخصصی</span>
+        </div>
+        <p class="tile-copy">با پنل‌هایی که شاخص‌های مرتبط را کنار هم می‌گذارند، عملکرد تیروئید، کبد و کلیه را دقیق‌تر بررسی کنید.</p>
+      </article>
+      <article class="about-tile">
+        <div class="tile-glow" aria-hidden="true"></div>
+        <div class="tile-scan" aria-hidden="true">
+          <div class="tile-ruler"></div>
+          <div class="tile-crosshair"><span></span></div>
+          <div class="tile-scan-line"></div>
+          <div class="tile-readout">03 / −0.24 +0.51</div>
+        </div>
+        <div class="tile-top">
+          <span class="tile-num" data-target="4">۴</span>
+          <span class="tile-unit">شاخص کلیدی CBC</span>
+        </div>
+        <p class="tile-copy">شمارش گلبول‌های قرمز و سفید، هموگلوبین و پلاکت‌ها را یک‌جا در شمارش کامل خون ببینید.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Test Catalogue -->
+  <section class="catalog" id="tests" tabindex="-1">
+    <div class="catalog-intro">
+      <div class="catalog-arc" id="catalogArc" aria-hidden="true"></div>
+      <p class="kicker">آزمایش‌های خون ما</p>
+      <h2 class="section-heading">
+        <span>نگاهی دقیق‌تر به</span>
+        <span>سلامت خون شما</span>
+      </h2>
+      <p>آزمایش‌های خون موجود در آزمایشگاه سرا را بررسی کنید؛ از شمارش روتین خون تا پنل‌های تیروئید، متابولیسم و بیشتر.</p>
+    </div>
+
+    <div class="test-grid" id="testGrid"></div>
+
+    <div class="catalog-toggle-wrap">
+      <button type="button" class="catalog-toggle" id="catalogToggle" aria-expanded="false" hidden>مشاهده همه آزمایش‌ها</button>
+    </div>
+  </section>
+
+  <!-- Memberships -->
+  <section class="memberships" id="memberships">
+    <header class="memberships-header">
+      <p class="kicker">عضویت‌های چکاپ</p>
+      <h2 class="section-heading">آزمایش خون را بخشی از روتین خود کنید.</h2>
+      <p class="memberships-lead">چکاپ سالانه را انتخاب کنید یا برای دنبال کردن دقیق‌تر شاخص‌ها، بررسی‌های منظم‌تری داشته باشید.</p>
+    </header>
+    <div class="membership-grid">
+      <article class="membership-card">
+        <h3>سرا اسنشال</h3>
+        <p class="membership-desc">مجموعه‌ای هدفمند از آزمایش‌های خون برای بررسی سالانه شما.</p>
+        <ul class="membership-list">
+          <li>شمارش گلبول‌های قرمز</li>
+          <li>شمارش گلبول‌های سفید</li>
+          <li>هموگلوبین</li>
+          <li>شمارش پلاکت‌ها</li>
+          <li>پنل چربی خون</li>
+          <li>قند خون</li>
+          <li>پنل عملکرد کبد</li>
+          <li>پنل عملکرد کلیه</li>
+        </ul>
+        <div class="membership-footer">
+          <div class="membership-price"><strong>$۱۹</strong><span>/ ماهانه</span></div>
+          <a href="#faq" class="membership-cta">سؤالات عضویت</a>
+        </div>
+      </article>
+      <article class="membership-card is-featured">
+        <h3>سرا پلاس</h3>
+        <p class="membership-desc">پنل جامع‌تر و چکاپ دوم برای دیدن روند تغییر شاخص‌ها در طول زمان.</p>
+        <ul class="membership-list">
+          <li>شمارش کامل خون (CBC)</li>
+          <li>پنل چربی خون</li>
+          <li>قند خون</li>
+          <li>پنل عملکرد کبد</li>
+          <li>پنل عملکرد کلیه</li>
+          <li>پنل تیروئید</li>
+          <li>هموگلوبین A1c</li>
+          <li>فریتین</li>
+          <li>ویتامین D</li>
+          <li>ویتامین B12</li>
+        </ul>
+        <div class="membership-footer">
+          <div class="membership-price"><strong>$۳۹</strong><span>/ ماهانه</span></div>
+          <a href="#faq" class="membership-cta">سؤالات عضویت</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <h2 class="section-heading">پیش از مراجعه.</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>تفاوت پلن اسنشال و پلاس چیست؟</summary>
+        <p class="faq-answer">پلن اسنشال شامل یک چکاپ سالانه با مجموعه‌ای هدفمند از آزمایش‌هاست. پلن پلاس دو چکاپ دارد و شاخص‌های تیروئید، قند خون بلندمدت، آهن و ویتامین‌ها را نیز پوشش می‌دهد.</p>
+      </details>
+      <details class="faq-item">
+        <summary>هر پلن شامل چه آزمایش‌هایی می‌شود؟</summary>
+        <p class="faq-answer">فهرست دقیق آزمایش‌های هر پلن در بخش بالا نمایش داده شده است و در کاتالوگ آزمایش‌های خون می‌توانید توضیح هر پنل را ببینید.</p>
+      </details>
+      <details class="faq-item">
+        <summary>چطور برای خون‌گیری آماده شوم؟</summary>
+        <p class="faq-answer">آمادگی لازم بسته به آزمایش‌های انتخابی متفاوت است. پیش از مراجعه، راهنمای نوبت خود را بررسی کنید یا از پذیرش آزمایشگاه بپرسید.</p>
+      </details>
+      <details class="faq-item">
+        <summary>نتیجه آزمایش کی آماده می‌شود؟</summary>
+        <p class="faq-answer">زمان آماده‌سازی نتایج بر اساس نوع آزمایش متفاوت است. هنگام ثبت نوبت می‌توانید زمان تقریبی تحویل پنل خود را بپرسید.</p>
+      </details>
+      <details class="faq-item">
+        <summary>چه کسی می‌تواند در درک نتایج کمکم کند؟</summary>
+        <p class="faq-answer">بهتر است نتایج آزمایش خود را نزد پزشک یا متخصص سلامت ببرید تا در کنار سابقه پزشکی‌تان به‌طور دقیق تفسیر شود.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <a href="#top" class="footer-brand" aria-label="آزمایشگاه سرا — بازگشت به بالا">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Cpath d='M11.7857 0C16.3223 0 20 3.67766 20 8.21429V20C15.4634 20 11.7857 16.3223 11.7857 11.7857V0Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C24.5366 20 28.2143 23.6777 28.2143 28.2143V40C23.6777 40 20 36.3223 20 31.7857V20Z' fill='%23ffffff'/%3E%3Cpath d='M40 11.7857C40 16.3223 36.3223 20 31.7857 20H20C20 15.4634 23.6777 11.7857 28.2143 11.7857H40Z' fill='%23ffffff'/%3E%3Cpath d='M20 20C20 24.5366 16.3223 28.2143 11.7857 28.2143H0C0 23.6777 3.67766 20 8.21429 20H20Z' fill='%23ffffff'/%3E%3C/svg%3E" alt="" width="24" height="24" loading="lazy" decoding="async" />
+      <span>آزمایشگاه سرا</span>
+    </a>
+    <nav class="footer-nav" aria-label="فوتر">
+      <a href="#about">درباره ما</a>
+      <a href="#tests">آزمایش‌ها</a>
+      <a href="#memberships">عضویت‌ها</a>
+      <a href="#faq">سؤالات متداول</a>
+    </nav>
+  </footer>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader-indicator" id="loaderIndicator">
+      <div class="loader-ring"></div>
+      <span class="loader-pct" id="loaderPct">۰٪</span>
+    </div>
+  </div>
+
+  <!-- WebGL Lost Context Toast -->
+  <div class="toast" id="toast" role="alert" hidden>ارتباط گرافیکی موقتاً قطع شد. برای بازیابی صحنه، صفحه را دوباره بارگذاری کنید.</div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/",
+        "@dimforge/rapier3d-compat": "https://unpkg.com/@dimforge/rapier3d-compat@0.21.0/dist/rapier.mjs"
+      }
+    }
+  </script>
+
+  <script type="module">
+    const SETTINGS = {
+      cell: { color: '#aa1025', radius: 1.46, thickness: 0.53, dent: 0.84, rim: 1.5, asymmetry: 0, roughness: 0.42, texture: 0.025, textureScale: 4.4, clearcoat: 0.18, sheen: 0.23, scatter: 0.5, variation: 0.24 },
+      flow: { count: 65, speed: 0.65, direction: -145, swirl: 0.47, rotation: 0.76, spread: 1.8, turbulence: 2, edgeCoverage: 0.62, chaos: 0.9, sizeVariation: 0.48, heroScale: 1.28, single: false, heroTiltX: -20, heroTiltY: 28, heroTiltZ: 34 },
+      particles: { count: 1000, size: 0.035, speed: 0.85, turbulence: 0.6, opacity: 0.55, color: '#b8d8df', smallCount: 85, smallSize: 0.085, smallSpeed: 1.1, smallRotation: 0.55, smallColor: '#db2c40' },
+      physics: { enabled: true, heroCollisions: true, restitution: 0.58, friction: 0.24, drag: 0.72, heroReturn: 1.8, heroDamping: 0.85, heroMass: 18, appearance: 22, heroImpact: 4.2, heroTargeting: 0.74 },
+      vision: { enabled: true, color: '#ffffff', opacity: 1, margin: 1.43, offset: 0.37, ticks: 120, markers: 7, speed: 2, fontSize: 0.11, links: 0.52, scan: true, labels: true, textColor: '#ffffff', backgroundColor: '#ffffff', backgroundOpacity: 0.17 },
+      light: { keyColor: '#dcf5ff', key: 3.5, keyX: 6, keyY: 7, keyZ: 5, fillColor: '#ed1834', fill: 1.6, fillX: -7, fillY: -2, fillZ: 4, rimColor: '#a0e3ee', rim: 5.2, rimX: 5, rimY: 5, rimZ: -8, ambient: 0.28, reflection: 0.5, glow: 0.75 },
+      camera: { fov: 37, focus: 13.2, aperture: 0.0023, blur: 0.013, dof: true, parallax: 25.15, parallaxSmoothing: 1.5, zoom: 1.04 },
+      effects: { bg: '#11151d', fogColor: '#2b2c3b', fog: 0.022, bloom: 0.25, exposure: 1.05, vignette: 0.36, grain: 0.025, saturation: 1.08, chromatic: 0.0006, quality: 1.75 },
+    };
+
+    const TESTS_DATA = [
+      ['شمارش کامل خون (CBC)', 'گلبول‌های قرمز، سفید، هموگلوبین و پلاکت‌ها.'],
+      ['پنل چربی خون (لیپید)', 'کلسترول تام، LDL، HDL و تری‌گلیسرید.'],
+      ['قند خون', 'اندازه‌گیری میزان گلوکز در لحظه نمونه‌گیری.'],
+      ['پنل عملکرد کبد', 'آنزیم‌های کبدی، بیلی‌روبین و پروتئین‌های منتخب.'],
+      ['پنل عملکرد کلیه', 'کراتینین، اوره و نرخ تخمینی فیلتراسیون.'],
+      ['پنل تیروئید', 'سطح TSH و هورمون‌های تیروئید.'],
+      ['بررسی آهن', 'آهن سرم و شاخص‌های انتقال آهن در بدن.'],
+      ['هموگلوبین A1c', 'نشان‌دهنده میانگین قند خون در ماه‌های اخیر.'],
+      ['ویتامین D', 'اندازه‌گیری ۲۵-هیدروکسی ویتامین D در خون.'],
+      ['ویتامین B12', 'اندازه‌گیری ویتامین B12 در گردش خون.'],
+      ['پروتئین واکنشی C (CRP)', 'اندازه‌گیری یکی از شاخص‌های التهاب در بدن.'],
+      ['پنل الکترولیت‌ها', 'سدیم، پتاسیم، کلراید و بی‌کربنات.'],
+      ['فریتین', 'اندازه‌گیری پروتئینی که ذخایر آهن بدن را نشان می‌دهد.'],
+      ['آزمایش‌های انعقاد خون', 'بررسی مدت زمان لازم برای لخته شدن خون.'],
+      ['فولات', 'اندازه‌گیری سطح ویتامین B9 در خون.'],
+    ];
+
+    const ARC_INDICES = [11, 5, 3, 0, 4, 2, 10];
+    const ARC_STATIC = [
+      { left: '10%', top: 235, rot: '-45deg', op: 0.28 },
+      { left: '22%', top: 105, rot: '-30deg', op: 0.8 },
+      { left: '36.5%', top: 24, rot: '-14deg', op: 1 },
+      { left: '51.5%', top: 0, rot: '1deg', op: 1 },
+      { left: '66.5%', top: 34, rot: '15deg', op: 1 },
+      { left: '80.5%', top: 125, rot: '30deg', op: 0.75 },
+      { left: '92%', top: 265, rot: '45deg', op: 0.26 },
+    ];
+
+    const STAGED_CELLS = [
+      [-1.3, 1.07, 0.65, -0.35, -0.45],
+      [-1.7, 1.12, -0.2, 0.5, 0.45],
+      [-7, 1.22, 0.4, 0.75, -0.4],
+      [-1.5, 1.05, 1, -0.2, 0.2],
+      [7.6, 1.32, 0.4, 1.1, -0.4],
+      [5, 1.16, 0.6, 0.3, 0.1],
+      [-12, 0.9, 1.3, -0.5, 0.6],
+      [-11, 1, 0.7, 0.4, 0.6],
+      [-17, 1.05, 0.8, -0.5, 0.3],
+      [-23, 0.7, -0.8, 0.5, 1],
+      [-2.8, 0.64, 0.65, -0.4, 0.3],
+      [-6.5, 0.78, -0.5, 0.6, -0.2],
+      [-10.5, 0.85, 0.4, -0.7, 0.4],
+    ];
+
+    const FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
+    const toFaDigits = (n) => String(n).replace(/\d/g, (d) => FA_DIGITS[d]);
+
+    const reducedMotionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const compactHeroMQ = window.matchMedia('(max-width: 767px), (pointer: coarse) and (max-height: 480px)');
+    const isCompactLayout = () => compactHeroMQ.matches;
+
+    function atlasPos(index) {
+      return `${(index % 4) * 33.333}% ${Math.floor(index / 4) * 33.333}%`;
+    }
+
+    function mulberry32(seed) {
+      let a = seed >>> 0;
+      return function () {
+        a |= 0;
+        a = (a + 0x6d2b79f5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function smoothstep(x, edge0, edge1) {
+      const t = Math.max(0, Math.min(1, (x - edge0) / (edge1 - edge0)));
+      return t * t * (3 - 2 * t);
+    }
+
+    function clamp(x, minVal, maxVal) {
+      return x < minVal ? minVal : x > maxVal ? maxVal : x;
+    }
+
+    // ================= DOM INITIALIZATION =================
+    function buildSpectrum() {
+      const spectrumEl = document.getElementById('spectrum');
+      const scanEl = spectrumEl.querySelector('.spectrum-scan');
+      const styleLines = new Array(32);
+      const frag = document.createDocumentFragment();
+      for (let i = 0; i < 32; i++) {
+        const l0 = 0.22 + ((47 * i + 13 * i * i) % 79) / 100;
+        const l1 = 0.22 + ((47 * i + 13 * i * i + (19 * i + 31)) % 79) / 100;
+        const l2 = 0.22 + ((47 * i + 13 * i * i + 2 * (19 * i + 31)) % 79) / 100;
+        const l3 = 0.22 + ((47 * i + 13 * i * i + 3 * (19 * i + 31)) % 79) / 100;
+        styleLines[i] =
+          `@keyframes sb${i}{0%,100%{transform:scaleY(${l0.toFixed(2)});opacity:.8}25%{transform:scaleY(${l1.toFixed(2)});opacity:.55}50%{transform:scaleY(${l2.toFixed(2)});opacity:1}75%{transform:scaleY(${l3.toFixed(2)});opacity:.7}}`;
+        const bar = document.createElement('div');
+        bar.className = i % 6 === 3 ? 'spectrum-bar is-peak' : 'spectrum-bar';
+        bar.style.setProperty('--level0', l0.toFixed(2));
+        bar.style.animationName = `sb${i}`;
+        bar.style.animationDuration = `${(4.2 + ((11 * i) % 23) * 0.1).toFixed(1)}s`;
+        bar.style.animationDelay = `${(-0.23 * i).toFixed(2)}s`;
+        frag.appendChild(bar);
+      }
+      const styleTag = document.createElement('style');
+      styleTag.textContent = styleLines.join('');
+      document.head.appendChild(styleTag);
+      spectrumEl.insertBefore(frag, scanEl);
+    }
+
+    function buildCatalog() {
+      const arcEl = document.getElementById('catalogArc');
+      const arcFrag = document.createDocumentFragment();
+      for (let n = 0; n < ARC_INDICES.length; n++) {
+        const tile = document.createElement('div');
+        tile.className = 'arc-tile atlas-icon';
+        tile.style.backgroundPosition = atlasPos(ARC_INDICES[n]);
+        tile.style.animationDelay = `${(-1.75 - 3.5 * n).toFixed(2)}s`;
+        const st = ARC_STATIC[n];
+        tile.style.setProperty('--static-left', st.left);
+        tile.style.setProperty('--static-top', `calc(${st.top} * var(--t))`);
+        tile.style.setProperty('--static-top-m', `${(st.top * 0.21).toFixed(1)}px`);
+        tile.style.setProperty('--static-rot', st.rot);
+        tile.style.setProperty('--static-opacity', String(st.op));
+        arcFrag.appendChild(tile);
+      }
+      arcEl.appendChild(arcFrag);
+
+      const gridEl = document.getElementById('testGrid');
+      const gridFrag = document.createDocumentFragment();
+      const previewCards = [];
+      for (let idx = 0; idx < TESTS_DATA.length; idx++) {
+        const [title, desc] = TESTS_DATA[idx];
+        const card = document.createElement('article');
+        card.className = 'test-card';
+        if (idx >= 12) {
+          card.classList.add('is-masked');
+          card.setAttribute('inert', '');
+          previewCards.push(card);
+        }
+        const icon = document.createElement('div');
+        icon.className = 'test-icon atlas-icon';
+        icon.style.backgroundPosition = atlasPos(idx);
+        icon.setAttribute('aria-hidden', 'true');
+
+        const body = document.createElement('div');
+        body.className = 'test-body';
+        const h3 = document.createElement('h3');
+        h3.textContent = title;
+        const p = document.createElement('p');
+        p.textContent = desc;
+        body.append(h3, p);
+        card.append(icon, body);
+        gridFrag.appendChild(card);
+      }
+      gridEl.appendChild(gridFrag);
+
+      const toggleBtn = document.getElementById('catalogToggle');
+      toggleBtn.hidden = false;
+      let expanded = false;
+      toggleBtn.addEventListener('click', () => {
+        expanded = !expanded;
+        toggleBtn.setAttribute('aria-expanded', String(expanded));
+        toggleBtn.textContent = expanded ? 'نمایش کمتر' : 'مشاهده همه آزمایش‌ها';
+        for (let i = 0; i < previewCards.length; i++) {
+          const card = previewCards[i];
+          card.classList.toggle('is-masked', !expanded);
+          if (expanded) card.removeAttribute('inert');
+          else card.setAttribute('inert', '');
+        }
+      });
+    }
+
+    function setupHeroLinks() {
+      const links = document.querySelectorAll('[data-hero-link]');
+      const navLinks = document.querySelectorAll('.hero-nav a');
+      const noteEls = document.querySelectorAll('.hero-notes p');
+
+      links.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          const href = link.getAttribute('href');
+          if (!href || !href.startsWith('#')) return;
+          e.preventDefault();
+          const targetId = href.slice(1);
+          const target = document.getElementById(targetId);
+
+          navLinks.forEach((nl) => {
+            if (nl.getAttribute('href') === href) nl.setAttribute('aria-current', 'location');
+            else nl.removeAttribute('aria-current');
+          });
+          noteEls.forEach((p) => p.classList.toggle('is-highlighted', p === target));
+
+          if (target) target.focus({ preventScroll: true });
+
+          const behavior = reducedMotionMQ.matches ? 'auto' : 'smooth';
+          if (isCompactLayout()) {
+            if (targetId === 'home') document.getElementById('top').scrollIntoView({ behavior });
+            else if (target) target.scrollIntoView({ behavior });
+          } else if ((targetId === 'about' || targetId === 'tests') && target) {
+            target.scrollIntoView({ behavior });
+          }
+        });
+      });
+    }
+
+    function setupAboutReveals() {
+      const heading = document.getElementById('aboutHeading');
+      const tilesGrid = document.getElementById('aboutTiles');
+      const nums = Array.from(tilesGrid.querySelectorAll('.tile-num'));
+      const targets = nums.map((el) => Number(el.dataset.target || 0));
+
+      let countRaf = 0;
+      let countActive = false;
+
+      function cancelCount() {
+        if (countRaf) cancelAnimationFrame(countRaf);
+        countRaf = 0;
+        countActive = false;
+      }
+
+      function setFinalNumbers() {
+        for (let i = 0; i < nums.length; i++) nums[i].textContent = toFaDigits(targets[i]);
+      }
+
+      function runCountUp() {
+        cancelCount();
+        countActive = true;
+        const start = performance.now();
+        function step(now) {
+          if (!countActive) return;
+          const t = clamp((now - start) / 1400, 0, 1);
+          const eased = 1 - (1 - t) * (1 - t);
+          for (let i = 0; i < nums.length; i++) {
+            nums[i].textContent = toFaDigits(t >= 1 ? targets[i] : Math.floor(targets[i] * eased));
+          }
+          if (t < 1) countRaf = requestAnimationFrame(step);
+          else { countActive = false; countRaf = 0; }
+        }
+        countRaf = requestAnimationFrame(step);
+      }
+
+      if (reducedMotionMQ.matches) {
+        setFinalNumbers();
+        return;
+      }
+
+      heading.classList.add('is-animated');
+      for (let i = 0; i < nums.length; i++) nums[i].textContent = '۰';
+
+      const headingObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.intersectionRatio >= 0.25) heading.classList.add('is-visible');
+          else if (!entry.isIntersecting) heading.classList.remove('is-visible');
+        }
+      }, { threshold: [0, 0.25] });
+      headingObserver.observe(heading);
+
+      let tilesVisible = false;
+      const tilesObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.intersectionRatio >= 0.25 && !tilesVisible) {
+            tilesVisible = true;
+            runCountUp();
+          } else if (!entry.isIntersecting) {
+            tilesVisible = false;
+            cancelCount();
+            for (let i = 0; i < nums.length; i++) nums[i].textContent = '۰';
+          }
+        }
+      }, { threshold: [0, 0.25] });
+      tilesObserver.observe(tilesGrid);
+
+      reducedMotionMQ.addEventListener('change', (e) => {
+        if (e.matches) {
+          headingObserver.disconnect();
+          tilesObserver.disconnect();
+          cancelCount();
+          heading.classList.remove('is-animated', 'is-visible');
+          setFinalNumbers();
+        }
+      });
+    }
+
+    buildSpectrum();
+    buildCatalog();
+    setupHeroLinks();
+    setupAboutReveals();
+
+    // ================= LOADER HELPERS =================
+    const loaderEl = document.getElementById('loader');
+    const loaderIndicator = document.getElementById('loaderIndicator');
+    const loaderPct = document.getElementById('loaderPct');
+    const toastEl = document.getElementById('toast');
+    let loaderProgress = 0;
+
+    function setLoaderProgress(val) {
+      loaderProgress = Math.max(loaderProgress, Math.min(100, Math.round(val)));
+      loaderPct.textContent = `${toFaDigits(loaderProgress)}٪`;
+    }
+
+    function showLoaderError() {
+      loaderIndicator.remove();
+      const err = document.createElement('p');
+      err.className = 'loader-error';
+      err.textContent = 'راه‌اندازی صحنه سه‌بعدی ناموفق بود. لطفاً صفحه را دوباره بارگذاری کنید.';
+      loaderEl.appendChild(err);
+    }
+
+    let toastTimer = 0;
+    function showLostContextToast() {
+      toastEl.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toastEl.hidden = true; }, 3200);
+    }
+
+    function dismissLoader() {
+      document.body.classList.add('is-scene-ready');
+      loaderEl.classList.add('is-leaving');
+      setTimeout(() => loaderEl.remove(), 500);
+    }
+
+    setLoaderProgress(10);
+
+    // ================= 3D SCENE & PHYSICS =================
+    async function initScene() {
+      const loadModule = (spec) => import(/* @vite-ignore */ spec);
+      const [
+        THREE,
+        { EffectComposer },
+        { RenderPass },
+        { BokehPass },
+        { UnrealBloomPass },
+        { ShaderPass },
+        { OutputPass },
+        RAPIERModule,
+      ] = await Promise.all([
+        loadModule('three'),
+        loadModule('three/addons/postprocessing/EffectComposer.js'),
+        loadModule('three/addons/postprocessing/RenderPass.js'),
+        loadModule('three/addons/postprocessing/BokehPass.js'),
+        loadModule('three/addons/postprocessing/UnrealBloomPass.js'),
+        loadModule('three/addons/postprocessing/ShaderPass.js'),
+        loadModule('three/addons/postprocessing/OutputPass.js'),
+        loadModule('@dimforge/rapier3d-compat'),
+      ]);
+
+      const RAPIER = RAPIERModule.default || RAPIERModule;
+      setLoaderProgress(35);
+
+      await RAPIER.init();
+      setLoaderProgress(60);
+
+      const container = document.getElementById('sceneContainer');
+      const heroStory = document.getElementById('top');
+      const heroFrame = document.getElementById('heroFrame');
+      const C = SETTINGS;
+
+      const isSoftwareGl = (() => {
+        try {
+          const probe = document.createElement('canvas').getContext('webgl2');
+          if (!probe) return true;
+          const ext = probe.getExtension('WEBGL_debug_renderer_info');
+          const param = ext ? ext.UNMASKED_RENDERER_WEBGL : probe.RENDERER;
+          const gpu = String(probe.getParameter(param) || '');
+          probe.getExtension('WEBGL_lose_context')?.loseContext();
+          return /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i.test(gpu);
+        } catch {
+          return false;
+        }
+      })();
+
+      const renderer = new THREE.WebGLRenderer({
+        antialias: false,
+        powerPreference: 'high-performance',
+      });
+      renderer.setClearColor(new THREE.Color(C.effects.bg), 1);
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = C.effects.exposure;
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+      const getTargetPixelRatio = () =>
+        Math.min(window.devicePixelRatio || 1, isSoftwareGl ? 1 : (isCompactLayout() ? 1.35 : C.effects.quality));
+      renderer.setPixelRatio(getTargetPixelRatio());
+
+      const canvas = renderer.domElement;
+      canvas.setAttribute('aria-label', 'جریان زنده سه‌بعدی سلول‌های خونی');
+      container.appendChild(canvas);
+
+      canvas.addEventListener('webglcontextlost', (e) => {
+        e.preventDefault();
+        showLostContextToast();
+      });
+
+      const scene = new THREE.Scene();
+      const visionScene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(C.effects.fogColor, C.effects.fog);
+
+      const heroAnchor = new THREE.Vector3(0, 0, 1.8);
+      const camera = new THREE.PerspectiveCamera(C.camera.fov, 1, 0.1, 90);
+      camera.zoom = C.camera.zoom;
+      camera.position.set(0, 0, 16);
+      camera.lookAt(heroAnchor);
+
+      // Lights
+      const keyLight = new THREE.DirectionalLight(C.light.keyColor, C.light.key);
+      keyLight.position.set(C.light.keyX, C.light.keyY, C.light.keyZ);
+      scene.add(keyLight);
+
+      const fillLight = new THREE.DirectionalLight(C.light.fillColor, C.light.fill);
+      fillLight.position.set(C.light.fillX, C.light.fillY, C.light.fillZ);
+      scene.add(fillLight);
+
+      const rimLight = new THREE.DirectionalLight(C.light.rimColor, C.light.rim);
+      rimLight.position.set(C.light.rimX, C.light.rimY, C.light.rimZ);
+      scene.add(rimLight);
+
+      scene.add(new THREE.HemisphereLight('#b4d5e6', '#370511', C.light.ambient));
+
+      // Environment map (PMREM sigma 0.035)
+      const pmremGenerator = new THREE.PMREMGenerator(renderer);
+      const envScene = new THREE.Scene();
+      envScene.background = new THREE.Color('#10151b');
+
+      function addEnvCard(hex, intensity, pos, w, h) {
+        const card = new THREE.Mesh(
+          new THREE.PlaneGeometry(w, h),
+          new THREE.MeshBasicMaterial({ color: new THREE.Color(hex).multiplyScalar(intensity), side: THREE.DoubleSide })
+        );
+        card.position.set(pos[0], pos[1], pos[2]);
+        card.lookAt(0, 0, 0);
+        envScene.add(card);
+      }
+      addEnvCard('#d6f1fa', 3, [7, 9, 4], 9, 5);
+      addEnvCard('#ec2942', 2, [-7, -3, 3], 7, 8);
+      addEnvCard('#9edfea', 2.5, [5, 4, -8], 5, 9);
+
+      const envRT = pmremGenerator.fromScene(envScene, 0.035);
+      scene.environment = envRT.texture;
+      pmremGenerator.dispose();
+      envScene.traverse((obj) => {
+        if (obj.geometry) obj.geometry.dispose();
+        if (obj.material) obj.material.dispose();
+      });
+
+      // Background texture (1536x864)
+      function createBackgroundTexture() {
+        const w = 1536, h = 864;
+        const bgCanvas = document.createElement('canvas');
+        bgCanvas.width = w;
+        bgCanvas.height = h;
+        const ctx = bgCanvas.getContext('2d');
+        ctx.fillStyle = C.effects.bg;
+        ctx.fillRect(0, 0, w, h);
+
+        function drawGlow(hex, cx, cy, radius, alpha) {
+          const col = new THREE.Color(hex);
+          const r = (col.r * 255) | 0, g = (col.g * 255) | 0, b = (col.b * 255) | 0;
+          const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
+          grad.addColorStop(0, `rgba(${r},${g},${b},${alpha})`);
+          grad.addColorStop(0.45, `rgba(${r},${g},${b},${alpha * 0.4})`);
+          grad.addColorStop(1, `rgba(${r},${g},${b},0)`);
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, w, h);
+        }
+
+        drawGlow(C.light.rimColor, 1450, -80, 1250, 0.7125);
+        drawGlow(C.light.keyColor, 1630, 100, 620, 0.6375);
+        drawGlow(C.light.fillColor, 90, 690, 820, 0.316);
+        drawGlow('#0b0d15', 730, 770, 550, 0.6);
+
+        const tex = new THREE.CanvasTexture(bgCanvas);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        tex.minFilter = THREE.LinearFilter;
+        tex.magFilter = THREE.LinearFilter;
+        return tex;
+      }
+      const bgTexture = createBackgroundTexture();
+      scene.background = bgTexture;
+
+      // Optimized 512x512 seamless greyscale membrane texture with precomputed X/Y LUTs
+      function createMembraneTexture() {
+        const size = 512;
+        const data = new Uint8Array(size * size * 4);
+        const rng = mulberry32(91);
+        const octaves = [
+          { grid: 8, weight: 0.18 },
+          { grid: 24, weight: 0.23 },
+          { grid: 64, weight: 0.30 },
+          { grid: 160, weight: 0.29 },
+        ].map(({ grid, weight }) => {
+          const arr = new Float32Array(grid * grid);
+          for (let i = 0; i < arr.length; i++) arr[i] = rng();
+          const idx0 = new Int32Array(size);
+          const idx1 = new Int32Array(size);
+          const frac = new Float32Array(size);
+          const invSize = grid / size;
+          for (let k = 0; k < size; k++) {
+            const g = k * invSize;
+            const i0 = g | 0;
+            const f = g - i0;
+            idx0[k] = i0 % grid;
+            idx1[k] = (i0 + 1) % grid;
+            frac[k] = f * f * (3 - 2 * f);
+          }
+          return { grid, weight, arr, idx0, idx1, frac };
+        });
+
+        for (let y = 0; y < size; y++) {
+          const rowBase = y * size * 4;
+          for (let x = 0; x < size; x++) {
+            let sum = 0;
+            for (let o = 0; o < 4; o++) {
+              const oc = octaves[o];
+              const g = oc.grid;
+              const y0 = oc.idx0[y] * g;
+              const y1 = oc.idx1[y] * g;
+              const x0 = oc.idx0[x];
+              const x1 = oc.idx1[x];
+              const fx = oc.frac[x];
+              const fy = oc.frac[y];
+              const arr = oc.arr;
+              const n00 = arr[y0 + x0];
+              const n01 = arr[y1 + x0];
+              const nx0 = n00 + (arr[y0 + x1] - n00) * fx;
+              const nx1 = n01 + (arr[y1 + x1] - n01) * fx;
+              sum += (nx0 + (nx1 - nx0) * fy) * oc.weight;
+            }
+            const byte = Math.max(0, Math.min(255, Math.round(sum * 255)));
+            const idx = rowBase + x * 4;
+            data[idx] = byte;
+            data[idx + 1] = byte;
+            data[idx + 2] = byte;
+            data[idx + 3] = 255;
+          }
+        }
+
+        const tex = new THREE.DataTexture(data, size, size, THREE.RGBAFormat);
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.RepeatWrapping;
+        tex.minFilter = THREE.LinearMipmapLinearFilter;
+        tex.magFilter = THREE.LinearFilter;
+        tex.generateMipmaps = true;
+        tex.needsUpdate = true;
+        return tex;
+      }
+      const membraneTex = createMembraneTexture();
+
+      // Biconcave Red Blood Cell geometry
+      function createCellGeometry(S, R) {
+        const { radius, thickness, dent, rim, asymmetry } = C.cell;
+        const vertCount = (R + 1) * (S + 1);
+        const positions = new Float32Array(vertCount * 3);
+        const colors = new Float32Array(vertCount * 3);
+        const uvs = new Float32Array(vertCount * 2);
+        const indices = [];
+        let maxHalfHeight = 0;
+
+        for (let j = 0; j <= R; j++) {
+          const phi = (Math.PI * j) / R;
+          const r = Math.sin(phi);
+          const r2 = r * r;
+          const profile = (1 - dent) + dent * ((2.2 + 0.9 * rim) * r2 - (0.8 + 0.5 * rim) * r2 * r2);
+          const halfHeight = thickness * Math.cos(phi) * profile;
+          if (Math.abs(halfHeight) > maxHalfHeight) maxHalfHeight = Math.abs(halfHeight);
+          const occ = 1 - dent * 0.68 * (1 - smoothstep(r, 0.12, 0.88));
+
+          for (let i = 0; i <= S; i++) {
+            const theta = (Math.PI * 2 * i) / S;
+            const irregularity =
+              asymmetry *
+              (0.46 * Math.sin(3 * theta + 0.4) +
+                0.26 * Math.cos(5 * theta - 2 * phi) +
+                0.18 * Math.sin(9 * theta + 3 * phi));
+            const d = radius * r * (1 + irregularity * r);
+            const vIdx = j * (S + 1) + i;
+            positions[vIdx * 3] = d * Math.cos(theta);
+            positions[vIdx * 3 + 1] = d * Math.sin(theta);
+            positions[vIdx * 3 + 2] = halfHeight * (1 + 0.6 * irregularity) + asymmetry * 0.16 * r2 * Math.sin(4 * theta + 2 * phi);
+            colors[vIdx * 3] = occ;
+            colors[vIdx * 3 + 1] = occ;
+            colors[vIdx * 3 + 2] = occ;
+            uvs[vIdx * 2] = i / S;
+            uvs[vIdx * 2 + 1] = j / R;
+          }
+        }
+
+        for (let j = 0; j < R; j++) {
+          for (let i = 0; i < S; i++) {
+            const a = j * (S + 1) + i;
+            const b = (j + 1) * (S + 1) + i;
+            const c = (j + 1) * (S + 1) + (i + 1);
+            const d = j * (S + 1) + (i + 1);
+            if (j !== 0) indices.push(a, b, d);
+            if (j !== R - 1) indices.push(b, c, d);
+          }
+        }
+
+        const geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+        geo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+        geo.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+        geo.setIndex(indices);
+        geo.computeVertexNormals();
+
+        const normAttr = geo.attributes.normal;
+        for (let j = 1; j < R; j++) {
+          const i0 = j * (S + 1);
+          const i1 = i0 + S;
+          const nx = normAttr.getX(i0) + normAttr.getX(i1);
+          const ny = normAttr.getY(i0) + normAttr.getY(i1);
+          const nz = normAttr.getZ(i0) + normAttr.getZ(i1);
+          const len = Math.hypot(nx, ny, nz) || 1;
+          normAttr.setXYZ(i0, nx / len, ny / len, nz / len);
+          normAttr.setXYZ(i1, nx / len, ny / len, nz / len);
+        }
+        for (let i = 0; i <= S; i++) {
+          normAttr.setXYZ(i, 0, 0, 1);
+          normAttr.setXYZ(R * (S + 1) + i, 0, 0, -1);
+        }
+        normAttr.needsUpdate = true;
+        return { geometry: geo, surfaceDepth: maxHalfHeight };
+      }
+
+      function createBaseHullPoints() {
+        const { radius, thickness, dent, rim } = C.cell;
+        const pts = [0, 0, thickness * (1 - dent), 0, 0, -thickness * (1 - dent)];
+        const rings = 9, segs = 16;
+        for (let j = 1; j < rings; j++) {
+          const phi = (Math.PI * j) / rings;
+          const r = Math.sin(phi);
+          const r2 = r * r;
+          const z = thickness * Math.cos(phi) * ((1 - dent) + dent * ((2.2 + 0.9 * rim) * r2 - (0.8 + 0.5 * rim) * r2 * r2));
+          const d = radius * r;
+          for (let i = 0; i < segs; i++) {
+            const theta = (Math.PI * 2 * i) / segs;
+            pts.push(d * Math.cos(theta), d * Math.sin(theta), z);
+          }
+        }
+        return new Float32Array(pts);
+      }
+
+      const heroBuilt = createCellGeometry(144, 80);
+      const streamGeo = createCellGeometry(88, 48).geometry;
+      const smallGeo = createCellGeometry(24, 14).geometry;
+      const baseHullPts = createBaseHullPoints();
+      const heroSurfaceDepth = heroBuilt.surfaceDepth;
+
+      function createCellMaterial(hexColor) {
+        const mat = new THREE.MeshPhysicalMaterial({
+          color: new THREE.Color(hexColor),
+          roughness: C.cell.roughness,
+          metalness: 0,
+          clearcoat: C.cell.clearcoat,
+          clearcoatRoughness: 0.3,
+          sheen: C.cell.sheen,
+          sheenColor: new THREE.Color('#f76579'),
+          sheenRoughness: 0.6,
+          envMapIntensity: C.light.reflection,
+          vertexColors: true,
+        });
+
+        mat.onBeforeCompile = (shader) => {
+          shader.uniforms.uMembrane = { value: membraneTex };
+          shader.uniforms.uTexStrength = { value: C.cell.texture };
+          shader.uniforms.uTexScale = { value: C.cell.textureScale };
+          shader.uniforms.uScatter = { value: C.cell.scatter };
+
+          shader.vertexShader = shader.vertexShader
+            .replace('#include <common>', '#include <common>\nvarying vec3 vObjPos;\nvarying vec3 vObjNorm;')
+            .replace('#include <begin_vertex>', '#include <begin_vertex>\nvObjPos = position;\nvObjNorm = normalize(normal);');
+
+          shader.fragmentShader = shader.fragmentShader
+            .replace(
+              '#include <common>',
+              `#include <common>
+              uniform sampler2D uMembrane;
+              uniform float uTexStrength;
+              uniform float uTexScale;
+              uniform float uScatter;
+              varying vec3 vObjPos;
+              varying vec3 vObjNorm;
+              float sampleTriplanar(vec3 p, vec3 n) {
+                vec3 w = pow(abs(n), vec3(4.0));
+                w /= max(w.x + w.y + w.z, 0.0001);
+                return texture2D(uMembrane, p.yz).r * w.x + texture2D(uMembrane, p.xz).r * w.y + texture2D(uMembrane, p.xy).r * w.z;
+              }`
+            )
+            .replace(
+              '#include <color_fragment>',
+              `#include <color_fragment>
+              float albSample = sampleTriplanar(vObjPos * uTexScale * 0.23, vObjNorm);
+              diffuseColor.rgb *= mix(1.0, 0.72 + 0.5 * albSample, min(3.0 * uTexStrength, 1.0));`
+            )
+            .replace(
+              '#include <normal_fragment_maps>',
+              `#include <normal_fragment_maps>
+              {
+                float h = sampleTriplanar(vObjPos * uTexScale, vObjNorm);
+                vec3 dPosX = dFdx(-vViewPosition);
+                vec3 dPosY = dFdy(-vViewPosition);
+                vec3 r1 = cross(dPosY, normal);
+                vec3 r2 = cross(normal, dPosX);
+                float det = dot(dPosX, r1);
+                if (abs(det) > 1e-8) {
+                  normal = normalize(abs(det) * normal - sign(det) * (dFdx(h) * r1 + dFdy(h) * r2) * uTexStrength * 2.5);
+                }
+              }`
+            )
+            .replace(
+              '#include <opaque_fragment>',
+              `{
+                vec3 V = normalize(vViewPosition);
+                float fresnel = pow(1.0 - saturate(dot(normal, V)), 2.6);
+                float backlight = pow(saturate(dot(-normal, normalize(vec3(0.6, 0.8, -0.5)))), 2.0);
+                outgoingLight += vec3(0.7, 0.018, 0.035) * uScatter * (0.4 * fresnel + 0.24 * backlight);
+              }
+              #include <opaque_fragment>`
+            );
+        };
+        mat.customProgramCacheKey = () => 'sera-rbc-mat-v2';
+        return mat;
+      }
+
+      const cellMat = createCellMaterial(C.cell.color);
+      const smallCellMat = createCellMaterial(C.particles.smallColor);
+
+      const heroMesh = new THREE.Mesh(heroBuilt.geometry, cellMat);
+      const heroRestQuat = new THREE.Quaternion().setFromEuler(
+        new THREE.Euler(
+          THREE.MathUtils.degToRad(C.flow.heroTiltX),
+          THREE.MathUtils.degToRad(C.flow.heroTiltY),
+          THREE.MathUtils.degToRad(C.flow.heroTiltZ),
+          'XYZ'
+        )
+      );
+      heroMesh.position.copy(heroAnchor);
+      heroMesh.quaternion.copy(heroRestQuat);
+      heroMesh.scale.setScalar(C.flow.heroScale);
+      scene.add(heroMesh);
+
+      const STREAM_COUNT = C.flow.count;
+      const SMALL_COUNT = C.particles.smallCount;
+
+      const streamMesh = new THREE.InstancedMesh(streamGeo, cellMat, STREAM_COUNT);
+      streamMesh.frustumCulled = false;
+      streamMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+      scene.add(streamMesh);
+
+      const smallMesh = new THREE.InstancedMesh(smallGeo, smallCellMat, SMALL_COUNT);
+      smallMesh.frustumCulled = false;
+      smallMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+      scene.add(smallMesh);
+
+      // Physics World (Rapier)
+      const world = new RAPIER.World({ x: 0, y: 0, z: 0 });
+      world.timestep = 1 / 90;
+      world.numSolverIterations = 6;
+      world.maxCcdSubsteps = 4;
+      const eventQueue = new RAPIER.EventQueue(true);
+
+      const scaledHullCache = new Float32Array(baseHullPts.length);
+      function buildColliderDesc(scale, mass, isEvent) {
+        const s = Math.max(0.015, scale);
+        for (let i = 0; i < baseHullPts.length; i++) scaledHullCache[i] = baseHullPts[i] * s;
+        const desc = RAPIER.ColliderDesc.convexHull(scaledHullCache) || RAPIER.ColliderDesc.ball(C.cell.radius * s * 0.5);
+        desc.setMass(mass).setRestitution(C.physics.restitution).setFriction(C.physics.friction);
+        if (isEvent) desc.setActiveEvents(RAPIER.ActiveEvents.COLLISION_EVENTS);
+        return desc;
+      }
+
+      const heroBody = world.createRigidBody(
+        RAPIER.RigidBodyDesc.dynamic()
+          .setTranslation(heroAnchor.x, heroAnchor.y, heroAnchor.z)
+          .setRotation({ x: heroRestQuat.x, y: heroRestQuat.y, z: heroRestQuat.z, w: heroRestQuat.w })
+          .setLinearDamping(0).setAngularDamping(0).setCcdEnabled(true).setCanSleep(false)
+      );
+      const heroCollider = world.createCollider(buildColliderDesc(C.flow.heroScale, C.physics.heroMass, true), heroBody);
+      const heroPrevPos = heroAnchor.clone(), heroCurrPos = heroAnchor.clone();
+      const heroPrevQuat = heroRestQuat.clone(), heroCurrQuat = heroRestQuat.clone();
+      const heroLastLinvel = new THREE.Vector3(), heroLastAngvel = new THREE.Vector3();
+      let impactPulse = 0;
+
+      const fovTan = Math.tan(THREE.MathUtils.degToRad(C.camera.fov) * 0.5);
+      const flowDirRad = THREE.MathUtils.degToRad(C.flow.direction);
+      const flowDirCos = Math.cos(flowDirRad);
+      const flowDirSin = Math.sin(flowDirRad);
+      const getViewHalfSize = (z, aspect) => {
+        const halfH = (Math.max(1.5, 16 - z) * fovTan) / C.camera.zoom;
+        return { halfW: halfH * aspect, halfH };
+      };
+
+      const rngCells = mulberry32(821);
+      const rngRecycle = mulberry32(1938);
+      const laneWidth = clamp(0.85 + (C.flow.spread - 1) * 0.15, 0.75, 1.05);
+      const streamCells = [];
+      const colliderHandleToCell = new Map();
+      const tmpColor = new THREE.Color();
+      const initAspect = window.innerWidth / Math.max(1, window.innerHeight);
+
+      for (let i = 0; i < STREAM_COUNT; i++) {
+        let x = (rngCells() * 2 - 1) * 12.5;
+        let y = (rngCells() * 2 - 1) * 8;
+        let z = -9 - rngCells() * 28;
+        let dataScale = 0.35 + rngCells() * 0.7;
+        let rx, ry, rz;
+
+        if (i < STAGED_CELLS.length) {
+          const st = STAGED_CELLS[i];
+          z = st[0]; dataScale = st[1]; rx = st[2]; ry = st[3]; rz = st[4];
+        } else {
+          rx = rngCells() * Math.PI;
+          ry = (rngCells() * 2 - 1) * 1.2;
+          rz = rngCells() * Math.PI * 2;
+        }
+
+        const phase = rngCells() * Math.PI * 2;
+        const pace = 0.65 + rngCells() * 0.65;
+        const tint = rngCells();
+        const spin = (rngCells() * 2 - 1) * 0.5;
+        const finalScale = dataScale * (1 + (tint - 0.5) * C.flow.sizeVariation);
+        const g = 1 - tint * C.cell.variation;
+        tmpColor.setRGB(g, g, g);
+        streamMesh.setColorAt(i, tmpColor);
+
+        const lRng = mulberry32(i * 607 + 1049);
+        const sx = i % 4 < 2 ? 1 : -1;
+        const sy = i % 4 % 2 === 0 ? 1 : -1;
+        const outerX = sx * (0.4 + lRng() * 0.43);
+        const outerY = sy * (0.4 + lRng() * 0.43);
+        const innerX = (lRng() * 2 - 1) * 0.525;
+        const innerY = (lRng() * 2 - 1) * 0.525;
+        const lanePhase = lRng() * Math.PI * 2;
+        const laneFreq = 0.7 + lRng() * 0.6;
+        const peripheral = ((7 * i) % 10 + 0.5) / 10 < C.flow.edgeCoverage;
+        const canAimHero = mulberry32(i * 119 + 37)() < C.physics.heroTargeting;
+
+        const half = getViewHalfSize(z, initAspect);
+        const laneX = laneWidth * (peripheral ? outerX : innerX) + 0.9 * (0.115 * Math.sin(lanePhase) + 0.045 * Math.sin(2 * lanePhase));
+        const laneY = laneWidth * (peripheral ? outerY : innerY) + 0.9 * (0.11 * Math.cos(lanePhase) + 0.04 * Math.sin(3 * lanePhase));
+        const peel = smoothstep(z, 2, 12) * C.cell.radius * finalScale * 1.35;
+        x = laneX * half.halfW + sx * peel;
+        y = laneY * half.halfH + sy * peel;
+
+        const startQuat = new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz, 'XYZ'));
+        const curColliderScale = Math.max(0.015, finalScale * Math.max(0.015, smoothstep(z, -56, -34)));
+        const mass = Math.max(0.003, finalScale * finalScale * finalScale);
+        const body = world.createRigidBody(
+          RAPIER.RigidBodyDesc.dynamic()
+            .setTranslation(x, y, z)
+            .setRotation({ x: startQuat.x, y: startQuat.y, z: startQuat.z, w: startQuat.w })
+            .setLinearDamping(0).setAngularDamping(0.22).setCcdEnabled(true).setCanSleep(false)
+        );
+        const collider = world.createCollider(buildColliderDesc(curColliderScale, mass, true), body);
+
+        const cell = {
+          kind: 'stream', index: i, body, collider, scale: finalScale, mass, colliderScale: curColliderScale,
+          phase, pace, spin, sx, sy, outerX, outerY, innerX, innerY, lanePhase, laneFreq, peripheral, canAimHero,
+          hitHero: false, passedHero: false, lastHeroHitTime: -10,
+          aimOffX: 0.95 * Math.cos(1.7 * phase), aimOffY: 0.7 * Math.sin(1.7 * phase),
+          prevPos: new THREE.Vector3(x, y, z), currPos: new THREE.Vector3(x, y, z),
+          prevQuat: startQuat.clone(), currQuat: startQuat.clone(),
+        };
+        colliderHandleToCell.set(collider.handle, cell);
+        streamCells.push(cell);
+      }
+      if (streamMesh.instanceColor) streamMesh.instanceColor.needsUpdate = true;
+
+      const smallCells = [];
+      for (let i = 0; i < SMALL_COUNT; i++) {
+        const x = (rngCells() * 2 - 1) * 12.5 * C.flow.spread;
+        const y = (rngCells() * 2 - 1) * 8 * C.flow.spread;
+        const z = -30 + rngCells() * 41;
+        const finalScale = (0.55 + rngCells() * 0.95) * C.particles.smallSize;
+        const phase = rngCells() * Math.PI * 2;
+        const pace = 0.7 + rngCells() * 0.8;
+        const startQuat = new THREE.Quaternion().setFromEuler(new THREE.Euler(phase, 0.7 * phase, phase, 'XYZ'));
+        const curColliderScale = Math.max(0.015, finalScale * Math.max(0.015, smoothstep(z, -56, -34)));
+        const mass = Math.max(0.003, finalScale * finalScale * finalScale);
+        const body = world.createRigidBody(
+          RAPIER.RigidBodyDesc.dynamic()
+            .setTranslation(x, y, z)
+            .setRotation({ x: startQuat.x, y: startQuat.y, z: startQuat.z, w: startQuat.w })
+            .setLinearDamping(0).setAngularDamping(0.22).setCcdEnabled(true).setCanSleep(false)
+        );
+        const collider = world.createCollider(buildColliderDesc(curColliderScale, mass, false), body);
+        smallCells.push({
+          kind: 'small', index: i, body, collider, scale: finalScale, mass, colliderScale: curColliderScale,
+          phase, pace, prevPos: new THREE.Vector3(x, y, z), currPos: new THREE.Vector3(x, y, z),
+          prevQuat: startQuat.clone(), currQuat: startQuat.clone(),
+        });
+      }
+
+      // Plasma dust
+      const DUST_COUNT = C.particles.count;
+      const rngDust = mulberry32(221);
+      const dustBasePos = new Float32Array(DUST_COUNT * 3);
+      const dustDrawPos = new Float32Array(DUST_COUNT * 3);
+      const dustPhase = new Float32Array(DUST_COUNT);
+      const dustScale = new Float32Array(DUST_COUNT);
+      const dustPace = new Float32Array(DUST_COUNT);
+
+      for (let i = 0; i < DUST_COUNT; i++) {
+        const b = i * 3;
+        const x = (rngDust() * 2 - 1) * 15.5;
+        const y = (rngDust() * 2 - 1) * 10.5;
+        const z = -56 + rngDust() * 69;
+        dustBasePos[b] = dustDrawPos[b] = x;
+        dustBasePos[b + 1] = dustDrawPos[b + 1] = y;
+        dustBasePos[b + 2] = dustDrawPos[b + 2] = z;
+        dustPhase[i] = rngDust() * Math.PI * 2;
+        dustScale[i] = 0.4 + rngDust() * 1.3;
+        dustPace[i] = 0.5 + rngDust();
+      }
+
+      const dustGeo = new THREE.BufferGeometry();
+      const dustPosAttr = new THREE.BufferAttribute(dustDrawPos, 3);
+      dustPosAttr.setUsage(THREE.DynamicDrawUsage);
+      dustGeo.setAttribute('position', dustPosAttr);
+      dustGeo.setAttribute('aScale', new THREE.BufferAttribute(dustScale, 1));
+
+      const dustMat = new THREE.ShaderMaterial({
+        uniforms: {
+          uFocus: { value: C.camera.focus },
+          uAperture: { value: C.camera.aperture },
+          uPixelHeight: { value: 1080 },
+          uOpacity: { value: C.particles.opacity },
+          uColor: { value: new THREE.Color(C.particles.color) },
+        },
+        vertexShader: `
+          attribute float aScale;
+          uniform float uFocus, uAperture, uPixelHeight;
+          varying float vDist, vVis, vDefocus;
+          void main() {
+            vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+            float d = length(mvPosition.xyz);
+            vDist = d;
+            vVis = smoothstep(-56.0, -32.0, position.z) * (1.0 - smoothstep(10.0, 16.0, position.z));
+            vDefocus = min(abs(d - uFocus) * uAperture * 90.0, 5.0);
+            gl_PointSize = clamp(0.035 * aScale * uPixelHeight / max(d, 1.0) * (1.0 + vDefocus), 1.0, 55.0);
+            gl_Position = projectionMatrix * mvPosition;
+          }
+        `,
+        fragmentShader: `
+          uniform float uOpacity;
+          uniform vec3 uColor;
+          varying float vDist, vVis, vDefocus;
+          void main() {
+            float r = length(gl_PointCoord - 0.5) * 2.0;
+            if (r > 1.0) discard;
+            float disc = 1.0 - smoothstep(0.25, 1.0, r);
+            float alpha = disc * uOpacity * exp(-0.018 * vDist) * vVis / (1.0 + 0.35 * vDefocus);
+            if (alpha < 0.002) discard;
+            gl_FragColor = vec4(uColor * (1.2 + 0.5 * disc), alpha);
+          }
+        `,
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      });
+
+      const dustPoints = new THREE.Points(dustGeo, dustMat);
+      dustPoints.frustumCulled = false;
+      scene.add(dustPoints);
+
+      // ================= VISION OVERLAY =================
+      const visionRoot = new THREE.Group();
+      visionScene.add(visionRoot);
+      const visionPlane = new THREE.Group();
+      visionRoot.add(visionPlane);
+
+      const H = C.cell.radius * C.vision.margin;
+      const FACE_Z = heroSurfaceDepth + C.vision.offset;
+      let faceSign = 1;
+      visionPlane.position.z = FACE_Z;
+
+      const createLineMat = (op) => new THREE.LineBasicMaterial({
+        color: 0xffffff, transparent: true, opacity: op, depthTest: true, depthWrite: false, toneMapped: false,
+      });
+
+      const frameSegs = [];
+      const addDashLine = (x1, y1, x2, y2, periodMult) => {
+        const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy);
+        const dash = H / 65, period = dash * periodMult;
+        const ux = dx / len, uy = dy / len;
+        for (let s = 0; s < len; s += period) {
+          const e = Math.min(len, s + dash);
+          frameSegs.push(x1 + ux * s, y1 + uy * s, 0, x1 + ux * e, y1 + uy * e, 0);
+        }
+      };
+      addDashLine(-H, H, H, H, 3);
+      addDashLine(-H, -H, H, -H, 3);
+      addDashLine(-H, -H, -H, H, 4);
+      addDashLine(H, -H, H, H, 4);
+      const frameGeo = new THREE.BufferGeometry();
+      frameGeo.setAttribute('position', new THREE.Float32BufferAttribute(frameSegs, 3));
+      const frameMat = createLineMat(0.27);
+      visionPlane.add(new THREE.LineSegments(frameGeo, frameMat));
+
+      const rulerSegs = [];
+      for (let i = 0; i <= 120; i++) {
+        const x = -H + (2 * H * i) / 120;
+        const len = i % 10 === 0 ? 0.055 * H : i % 5 === 0 ? 0.033 * H : 0.015 * H;
+        rulerSegs.push(x, H, 0, x, H + len, 0, x, -H, 0, x, -H - len, 0);
+      }
+      const bLen = 0.085 * H;
+      [[-1, 1], [1, 1], [-1, -1], [1, -1]].forEach(([sx, sy]) => {
+        rulerSegs.push(sx * H, sy * H, 0, sx * (H - bLen), sy * H, 0, sx * H, sy * H, 0, sx * H, sy * (H - bLen), 0);
+      });
+      const rulerGeo = new THREE.BufferGeometry();
+      rulerGeo.setAttribute('position', new THREE.Float32BufferAttribute(rulerSegs, 3));
+      const rulerMat = createLineMat(0.72);
+      visionPlane.add(new THREE.LineSegments(rulerGeo, rulerMat));
+
+      const MARKER_COUNT = C.vision.markers;
+      const MARKER_HALF = 0.0737;
+      const MARKER_ARM = MARKER_HALF * 0.52;
+      const rngVision = mulberry32(513);
+      const sectorSpan = (Math.PI * 2) / MARKER_COUNT;
+      const markers = [];
+      for (let i = 0; i < MARKER_COUNT; i++) {
+        const ang = sectorSpan * i + 0.1;
+        const r = 0.68 * C.cell.radius;
+        const x = Math.cos(ang) * r, y = Math.sin(ang) * r;
+        markers.push({ i, x, y, startX: x, startY: y, targetX: x, targetY: y, tStart: 0, tDur: 2 + rngVision() * 3, vPhase: rngVision() * Math.PI * 2, numStr: String(i + 1).padStart(2, '0') });
+      }
+
+      const makeDynLine = (floats, op) => {
+        const arr = new Float32Array(floats);
+        const geo = new THREE.BufferGeometry();
+        const attr = new THREE.BufferAttribute(arr, 3);
+        attr.setUsage(THREE.DynamicDrawUsage);
+        geo.setAttribute('position', attr);
+        const mat = createLineMat(op);
+        visionPlane.add(new THREE.LineSegments(geo, mat));
+        return { arr, geo, attr, mat };
+      };
+      const markerBuf = makeDynLine(MARKER_COUNT * 8 * 2 * 3, 0.95);
+      const linkBuf = makeDynLine(MARKER_COUNT * 2 * 2 * 3, 0.52);
+      const leaderBuf = makeDynLine(MARKER_COUNT * 2 * 3, 0.52);
+      const scanBuf = makeDynLine(2 * 2 * 3, 0.33);
+
+      const labelBgArr = new Float32Array(MARKER_COUNT * 6 * 3);
+      const labelBgGeo = new THREE.BufferGeometry();
+      const labelBgAttr = new THREE.BufferAttribute(labelBgArr, 3);
+      labelBgAttr.setUsage(THREE.DynamicDrawUsage);
+      labelBgGeo.setAttribute('position', labelBgAttr);
+      const labelBgMat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: C.vision.backgroundOpacity, depthTest: true, depthWrite: false, toneMapped: false, side: THREE.DoubleSide });
+      visionPlane.add(new THREE.Mesh(labelBgGeo, labelBgMat));
+
+      // Runtime glyph atlas
+      const CHARS = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ.-+/ ';
+      const cellW = 40, cellH = 64, cols = 16, rows = Math.ceil(CHARS.length / cols);
+      const gCanvas = document.createElement('canvas');
+      gCanvas.width = cols * cellW; gCanvas.height = rows * cellH;
+      const gCtx = gCanvas.getContext('2d');
+      gCtx.font = '600 48px "Courier New", monospace';
+      gCtx.fillStyle = '#ffffff';
+      gCtx.textAlign = 'center';
+      gCtx.textBaseline = 'middle';
+      const charUV = new Map();
+      for (let i = 0; i < CHARS.length; i++) {
+        const col = i % cols, row = Math.floor(i / cols);
+        gCtx.fillText(CHARS[i], col * cellW + cellW / 2, row * cellH + cellH / 2 + 2);
+        charUV.set(CHARS[i], [col / cols, 1 - (row + 1) / rows, (col + 1) / cols, 1 - row / rows]);
+      }
+      const glyphTex = new THREE.CanvasTexture(gCanvas);
+      glyphTex.colorSpace = THREE.SRGBColorSpace;
+      glyphTex.minFilter = THREE.LinearFilter;
+      glyphTex.magFilter = THREE.LinearFilter;
+
+      const MAX_GLYPHS = 320;
+      const glyphPos = new Float32Array(MAX_GLYPHS * 18);
+      const glyphUv = new Float32Array(MAX_GLYPHS * 12);
+      const glyphGeo = new THREE.BufferGeometry();
+      const glyphPosAttr = new THREE.BufferAttribute(glyphPos, 3);
+      const glyphUvAttr = new THREE.BufferAttribute(glyphUv, 2);
+      glyphPosAttr.setUsage(THREE.DynamicDrawUsage);
+      glyphUvAttr.setUsage(THREE.DynamicDrawUsage);
+      glyphGeo.setAttribute('position', glyphPosAttr);
+      glyphGeo.setAttribute('uv', glyphUvAttr);
+      const glyphMat = new THREE.MeshBasicMaterial({ map: glyphTex, color: 0xffffff, transparent: true, opacity: 1, depthTest: true, depthWrite: false, toneMapped: false, side: THREE.DoubleSide });
+      visionPlane.add(new THREE.Mesh(glyphGeo, glyphMat));
+
+      const signed2 = (n) => (n >= 0 ? '+' : '-') + Math.abs(n).toFixed(2);
+      const spaceUV = charUV.get(' ');
+
+      function pushGlyphString(str, x, y, glyphH, glyphW, cursor, alignRight = false) {
+        const sx = alignRight ? x - str.length * glyphW : x;
+        for (let i = 0; i < str.length; i++) {
+          if (cursor.count >= MAX_GLYPHS) break;
+          const uv = charUV.get(str[i]) || spaceUV;
+          const x0 = sx + i * glyphW, x1 = x0 + glyphW, y0 = y, y1 = y + glyphH;
+          const b = cursor.count * 18, u = cursor.count * 12;
+          glyphPos[b] = x0; glyphPos[b + 1] = y0; glyphPos[b + 2] = 0.004;
+          glyphPos[b + 3] = x1; glyphPos[b + 4] = y0; glyphPos[b + 5] = 0.004;
+          glyphPos[b + 6] = x1; glyphPos[b + 7] = y1; glyphPos[b + 8] = 0.004;
+          glyphPos[b + 9] = x0; glyphPos[b + 10] = y0; glyphPos[b + 11] = 0.004;
+          glyphPos[b + 12] = x1; glyphPos[b + 13] = y1; glyphPos[b + 14] = 0.004;
+          glyphPos[b + 15] = x0; glyphPos[b + 16] = y1; glyphPos[b + 17] = 0.004;
+          glyphUv[u] = uv[0]; glyphUv[u + 1] = uv[1];
+          glyphUv[u + 2] = uv[2]; glyphUv[u + 3] = uv[1];
+          glyphUv[u + 4] = uv[2]; glyphUv[u + 5] = uv[3];
+          glyphUv[u + 6] = uv[0]; glyphUv[u + 7] = uv[1];
+          glyphUv[u + 8] = uv[2]; glyphUv[u + 9] = uv[3];
+          glyphUv[u + 10] = uv[0]; glyphUv[u + 11] = uv[3];
+          cursor.count++;
+        }
+      }
+
+      const tmpHeroLocalCam = new THREE.Vector3();
+      const tmpHeroInvQuat = new THREE.Quaternion();
+      const tmpYXZ = new THREE.Euler(0, 0, 0, 'YXZ');
+      const labelBoxes = new Array(MARKER_COUNT);
+      const linkSeen = new Uint8Array(MARKER_COUNT * MARKER_COUNT);
+      const glyphCursor = { count: 0 };
+      const depthOverrideMat = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: true, depthTest: true });
+      const CORNERS = [[-1, 1], [1, 1], [-1, -1], [1, -1]];
+
+      function updateVisionOverlay(sceneTime) {
+        visionRoot.position.copy(heroMesh.position);
+        visionRoot.quaternion.copy(heroMesh.quaternion);
+        visionRoot.scale.copy(heroMesh.scale);
+
+        tmpHeroLocalCam.copy(camera.position).sub(heroMesh.position);
+        tmpHeroInvQuat.copy(heroMesh.quaternion).invert();
+        tmpHeroLocalCam.applyQuaternion(tmpHeroInvQuat).divideScalar(C.flow.heroScale);
+        if (faceSign > 0 && tmpHeroLocalCam.z < -0.3) faceSign = -1;
+        else if (faceSign < 0 && tmpHeroLocalCam.z > 0.3) faceSign = 1;
+        visionPlane.position.z = faceSign * FACE_Z;
+        visionPlane.rotation.y = faceSign > 0 ? 0 : Math.PI;
+
+        const a = Math.min(1, 1 + 0.2 * impactPulse);
+        frameMat.opacity = 0.27 * a;
+        rulerMat.opacity = 0.72 * a;
+        markerBuf.mat.opacity = 0.95 * a;
+        linkBuf.mat.opacity = 0.52 * a;
+        leaderBuf.mat.opacity = 0.52 * a;
+        scanBuf.mat.opacity = 0.33 * a;
+        labelBgMat.opacity = C.vision.backgroundOpacity * a;
+        glyphMat.opacity = a;
+
+        const T = sceneTime * C.vision.speed;
+        const Tq = Math.floor(T * 9) / 9;
+
+        const mArr = markerBuf.arr;
+        let mOff = 0;
+        for (let i = 0; i < MARKER_COUNT; i++) {
+          const m = markers[i];
+          if (T >= m.tStart + m.tDur) {
+            m.startX = m.targetX; m.startY = m.targetY;
+            m.tStart = T; m.tDur = 2 + rngVision() * 3;
+            const r = (0.4 + rngVision() * 0.5) * C.cell.radius;
+            const ang = i * sectorSpan + (rngVision() * 2 - 1) * 0.4 * sectorSpan;
+            m.targetX = Math.cos(ang) * r; m.targetY = Math.sin(ang) * r;
+          }
+          const u = smoothstep(T, m.tStart, m.tStart + m.tDur);
+          m.x = m.startX + (m.targetX - m.startX) * u;
+          m.y = m.startY + (m.targetY - m.startY) * u;
+          for (let c = 0; c < 4; c++) {
+            const sx = CORNERS[c][0], sy = CORNERS[c][1];
+            const cx = m.x + sx * MARKER_HALF, cy = m.y + sy * MARKER_HALF;
+            mArr[mOff++] = cx; mArr[mOff++] = cy; mArr[mOff++] = 0;
+            mArr[mOff++] = cx - sx * MARKER_ARM; mArr[mOff++] = cy; mArr[mOff++] = 0;
+            mArr[mOff++] = cx; mArr[mOff++] = cy; mArr[mOff++] = 0;
+            mArr[mOff++] = cx; mArr[mOff++] = cy - sy * MARKER_ARM; mArr[mOff++] = 0;
+          }
+        }
+        markerBuf.attr.needsUpdate = true;
+
+        linkSeen.fill(0);
+        const lArr = linkBuf.arr;
+        let lOff = 0;
+        for (let i = 0; i < MARKER_COUNT; i++) {
+          let b1 = -1, b2 = -1, d1 = Infinity, d2 = Infinity;
+          for (let j = 0; j < MARKER_COUNT; j++) {
+            if (i === j) continue;
+            const dx = markers[i].x - markers[j].x, dy = markers[i].y - markers[j].y;
+            const d = dx * dx + dy * dy;
+            if (d < d1) { d2 = d1; b2 = b1; d1 = d; b1 = j; }
+            else if (d < d2) { d2 = d; b2 = j; }
+          }
+          if (b1 >= 0) {
+            const lo = i < b1 ? i : b1, hi = i < b1 ? b1 : i;
+            if (!linkSeen[lo * MARKER_COUNT + hi]) {
+              linkSeen[lo * MARKER_COUNT + hi] = 1;
+              lArr[lOff++] = markers[i].x; lArr[lOff++] = markers[i].y; lArr[lOff++] = 0;
+              lArr[lOff++] = markers[b1].x; lArr[lOff++] = markers[b1].y; lArr[lOff++] = 0;
+            }
+          }
+          if (b2 >= 0) {
+            const lo = i < b2 ? i : b2, hi = i < b2 ? b2 : i;
+            if (!linkSeen[lo * MARKER_COUNT + hi]) {
+              linkSeen[lo * MARKER_COUNT + hi] = 1;
+              lArr[lOff++] = markers[i].x; lArr[lOff++] = markers[i].y; lArr[lOff++] = 0;
+              lArr[lOff++] = markers[b2].x; lArr[lOff++] = markers[b2].y; lArr[lOff++] = 0;
+            }
+          }
+        }
+        linkBuf.geo.setDrawRange(0, lOff / 3);
+        linkBuf.attr.needsUpdate = true;
+
+        const scanY = Math.sin(0.8 * T) * C.cell.radius;
+        const hc = Math.sqrt(Math.max(0, C.cell.radius * C.cell.radius - scanY * scanY));
+        const sArr = scanBuf.arr;
+        sArr[0] = -hc; sArr[1] = scanY; sArr[2] = 0;
+        sArr[3] = hc; sArr[4] = scanY; sArr[5] = 0;
+        sArr[6] = -hc * 0.98; sArr[7] = scanY + 0.017; sArr[8] = 0;
+        sArr[9] = hc * 0.98; sArr[10] = scanY + 0.017; sArr[11] = 0;
+        scanBuf.attr.needsUpdate = true;
+
+        const glyphH = C.vision.fontSize, glyphW = 0.066, padW = 0.035;
+        glyphCursor.count = 0;
+        const ldArr = leaderBuf.arr;
+        let ldOff = 0, bgOff = 0, boxCount = 0;
+
+        for (let i = 0; i < MARKER_COUNT; i++) {
+          const m = markers[i];
+          const v = 0.18 * Math.sin(0.7 * Tq + m.vPhase);
+          const text = `${m.numStr} ${signed2(m.x / C.cell.radius)} ${signed2(m.y / C.cell.radius)} ${signed2(v)}`;
+          const boxW = text.length * glyphW + padW, boxH = glyphH;
+          const lx = clamp(m.x + 1.6 * MARKER_HALF, -H + 0.04, H - boxW - 0.04);
+          const baseLy = clamp(m.y + 1.3 * MARKER_HALF, -H + 0.04, H - boxH - 0.04);
+          let ly = baseLy, moved = false;
+
+          for (let attempt = 0; attempt < 12; attempt++) {
+            let overlaps = false;
+            for (let bIdx = 0; bIdx < boxCount; bIdx++) {
+              const b = labelBoxes[bIdx];
+              if (lx < b.x + b.w + 0.02 && lx + boxW + 0.02 > b.x && ly < b.y + b.h + 0.015 && ly + boxH + 0.015 > b.y) {
+                overlaps = true;
+                break;
+              }
+            }
+            if (!overlaps) break;
+            moved = true;
+            ly = clamp(baseLy + (attempt % 2 === 0 ? 1 : -1) * Math.ceil((attempt + 1) / 2) * 1.55 * glyphH, -H + 0.04, H - boxH - 0.04);
+          }
+          labelBoxes[boxCount++] = { x: lx, y: ly, w: boxW, h: boxH };
+
+          if (moved) {
+            ldArr[ldOff++] = m.x; ldArr[ldOff++] = m.y; ldArr[ldOff++] = 0;
+            ldArr[ldOff++] = lx; ldArr[ldOff++] = ly + boxH * 0.5; ldArr[ldOff++] = 0;
+          }
+
+          const bx0 = lx - padW * 0.5, bx1 = bx0 + boxW, by0 = ly, by1 = ly + boxH;
+          labelBgArr[bgOff++] = bx0; labelBgArr[bgOff++] = by0; labelBgArr[bgOff++] = 0.001;
+          labelBgArr[bgOff++] = bx1; labelBgArr[bgOff++] = by0; labelBgArr[bgOff++] = 0.001;
+          labelBgArr[bgOff++] = bx1; labelBgArr[bgOff++] = by1; labelBgArr[bgOff++] = 0.001;
+          labelBgArr[bgOff++] = bx0; labelBgArr[bgOff++] = by0; labelBgArr[bgOff++] = 0.001;
+          labelBgArr[bgOff++] = bx1; labelBgArr[bgOff++] = by1; labelBgArr[bgOff++] = 0.001;
+          labelBgArr[bgOff++] = bx0; labelBgArr[bgOff++] = by1; labelBgArr[bgOff++] = 0.001;
+
+          pushGlyphString(text, lx, ly, glyphH, glyphW, glyphCursor, false);
+        }
+
+        leaderBuf.geo.setDrawRange(0, ldOff / 3);
+        leaderBuf.attr.needsUpdate = true;
+        labelBgGeo.setDrawRange(0, bgOff / 3);
+        labelBgAttr.needsUpdate = true;
+
+        const capH = glyphH * 0.83, capW = glyphW * 0.83;
+        tmpYXZ.setFromQuaternion(heroMesh.quaternion, 'YXZ');
+        pushGlyphString(`MEMBRANE 01 / ORBIT ${signed2(THREE.MathUtils.radToDeg(tmpYXZ.y))}`, -H, H + 0.12, capH, capW, glyphCursor, false);
+        pushGlyphString(`${String(Math.floor(sceneTime * 24)).padStart(6, '0')} FRAMES  07 PTS`, -H, -H - 0.19, capH, capW, glyphCursor, false);
+        pushGlyphString(impactPulse > 0.15 ? 'IMPACT / TRACKING' : 'LIVE / TRACKING', H, -H - 0.19, capH * 0.75, capW * 0.75, glyphCursor, true);
+
+        glyphGeo.setDrawRange(0, glyphCursor.count * 6);
+        glyphPosAttr.needsUpdate = true;
+        glyphUvAttr.needsUpdate = true;
+      }
+
+      // ================= POST-PROCESSING (OPTIMIZED HALF-RES BLOOM) =================
+      const composer = !isSoftwareGl ? new EffectComposer(renderer) : null;
+      let bokehPass = null, bloomPass = null, gradePass = null;
+
+      if (composer) {
+        composer.addPass(new RenderPass(scene, camera));
+
+        bokehPass = new BokehPass(scene, camera, {
+          focus: C.camera.focus,
+          aperture: C.camera.aperture,
+          maxblur: C.camera.blur,
+        });
+        const origBokehRender = bokehPass.render.bind(bokehPass);
+        bokehPass.render = function (rend, writeBuf, readBuf, delta, mask) {
+          const prevBg = scene.background;
+          const prevDust = dustPoints.visible;
+          scene.background = null;
+          dustPoints.visible = false;
+          origBokehRender(rend, writeBuf, readBuf, delta, mask);
+          scene.background = prevBg;
+          dustPoints.visible = prevDust;
+        };
+        composer.addPass(bokehPass);
+
+        // Half-resolution bloom: ~4x faster blur with identical soft glow
+        bloomPass = new UnrealBloomPass(
+          new THREE.Vector2(Math.max(1, window.innerWidth >> 1), Math.max(1, window.innerHeight >> 1)),
+          C.effects.bloom,
+          0.65,
+          0.85
+        );
+        composer.addPass(bloomPass);
+
+        gradePass = new ShaderPass({
+          uniforms: {
+            tDiffuse: { value: null },
+            uChromatic: { value: C.effects.chromatic },
+            uSaturation: { value: C.effects.saturation },
+            uVignette: { value: C.effects.vignette },
+            uGrain: { value: C.effects.grain },
+            uTime: { value: 0 },
+          },
+          vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+          fragmentShader: `
+            uniform sampler2D tDiffuse;
+            uniform float uChromatic, uSaturation, uVignette, uGrain, uTime;
+            varying vec2 vUv;
+            float hash12(vec2 p) {
+              vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+              p3 += dot(p3, p3.yzx + 33.33);
+              return fract((p3.x + p3.y) * p3.z);
+            }
+            void main() {
+              vec2 offset = (vUv - 0.5) * uChromatic;
+              vec4 gSample = texture2D(tDiffuse, vUv);
+              vec3 col = vec3(texture2D(tDiffuse, vUv + offset).r, gSample.g, texture2D(tDiffuse, vUv - offset).b);
+              float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));
+              col = mix(vec3(luma), col, uSaturation);
+              col *= 1.0 - uVignette * smoothstep(0.18, 0.73, length((vUv - 0.5) * vec2(1.05, 1.0)));
+              col += (hash12(vUv * 1024.0 + fract(uTime * 17.31) * 317.1) - 0.5) * uGrain * 0.25;
+              gl_FragColor = vec4(col, gSample.a);
+            }
+          `,
+        });
+        composer.addPass(gradePass);
+        composer.addPass(new OutputPass());
+      }
+
+      // Cached layout metrics (avoids per-frame getBoundingClientRect reflows!)
+      let viewportW = window.innerWidth;
+      let viewportH = window.innerHeight;
+      let heroTop = 0;
+      let heroHeight = 1;
+      let canvasAspect = 1;
+
+      function updateLayoutCache() {
+        const rect = heroStory.getBoundingClientRect();
+        heroTop = window.scrollY + rect.top;
+        heroHeight = Math.max(1, rect.height);
+      }
+
+      function updateSize() {
+        const compact = isCompactLayout();
+        viewportW = window.innerWidth;
+        viewportH = window.innerHeight;
+        const rect = container.getBoundingClientRect();
+        const cw = Math.max(1, Math.round(rect.width || viewportW));
+        const ch = Math.max(1, Math.round(rect.height || viewportH));
+        canvasAspect = cw / ch;
+
+        const pr = getTargetPixelRatio();
+        renderer.setPixelRatio(pr);
+        renderer.setSize(cw, ch, false);
+        if (composer) {
+          composer.setPixelRatio(pr);
+          composer.setSize(cw, ch);
+          bloomPass.resolution.set(Math.max(1, cw >> 1), Math.max(1, ch >> 1));
+        }
+        dustMat.uniforms.uPixelHeight.value = ch * pr;
+
+        camera.aspect = canvasAspect;
+        if (compact) {
+          camera.zoom = C.camera.zoom * Math.min(1, canvasAspect / 0.78);
+          camera.setViewOffset(cw, ch, 0, -0.15 * ch, cw, ch);
+        } else {
+          camera.zoom = C.camera.zoom;
+          camera.clearViewOffset();
+        }
+        camera.updateProjectionMatrix();
+        updateLayoutCache();
+      }
+      updateSize();
+      window.addEventListener('resize', updateSize, { passive: true });
+
+      // Pointer parallax (non-touch only, canvas target only)
+      let rawPx = 0, rawPy = 0, smoothPx = 0, smoothPy = 0;
+      document.addEventListener('pointermove', (e) => {
+        if (e.pointerType === 'touch' || isCompactLayout() || e.target !== canvas) return;
+        rawPx = clamp((e.clientX / Math.max(1, viewportW)) * 2 - 1, -1, 1);
+        rawPy = clamp((e.clientY / Math.max(1, viewportH)) * 2 - 1, -1, 1);
+      }, { passive: true });
+      document.addEventListener('pointerleave', () => { rawPx = 0; rawPy = 0; }, { passive: true });
+
+      const getRawScrollProgress = () => {
+        const sy = window.scrollY;
+        if (isCompactLayout()) {
+          const stageH = Math.max(520, viewportH * 0.82);
+          return clamp((sy - heroTop) / (0.72 * stageH), 0, 1);
+        }
+        return clamp((sy - heroTop) / Math.max(1, heroHeight - viewportH), 0, 1);
+      };
+      let smoothProgress = getRawScrollProgress();
+
+      const isHeroVisible = () => {
+        if (document.hidden) return false;
+        const sy = window.scrollY;
+        return sy < heroTop + heroHeight && sy + viewportH > heroTop;
+      };
+
+      const tmpMat = new THREE.Matrix4();
+      const tmpPos = new THREE.Vector3();
+      const tmpQuat = new THREE.Quaternion();
+      const tmpQuatInv = new THREE.Quaternion();
+      const tmpScale = new THREE.Vector3();
+      const tmpErrQuat = new THREE.Quaternion();
+      const tmpAxis = new THREE.Vector3();
+      const tmpLv = new THREE.Vector3();
+      const tmpAv = new THREE.Vector3();
+
+      let physicsTime = 0, sceneTime = 0, accumulator = 0;
+      const FIXED_DT = 1 / 90;
+
+      function rebuildColliderIfNeeded(cell, z) {
+        const targetS = Math.max(0.015, cell.scale * Math.max(0.015, smoothstep(z, -56, -34)));
+        if (Math.abs(targetS - cell.colliderScale) / cell.colliderScale > 0.045) {
+          colliderHandleToCell.delete(cell.collider.handle);
+          world.removeCollider(cell.collider, false);
+          cell.collider = world.createCollider(buildColliderDesc(targetS, cell.mass, cell.kind === 'stream'), cell.body);
+          cell.colliderScale = targetS;
+          if (cell.kind === 'stream') colliderHandleToCell.set(cell.collider.handle, cell);
+        }
+      }
+
+      function recycleStreamCell(c) {
+        const z = -58 - rngRecycle() * 5;
+        c.hitHero = false; c.passedHero = false;
+        const ang = rngRecycle() * Math.PI * 2;
+        const rad = C.cell.radius * C.flow.heroScale * (0.25 + rngRecycle() * 0.55);
+        c.aimOffX = Math.cos(ang) * rad;
+        c.aimOffY = Math.sin(ang) * rad * 0.8;
+
+        const half = getViewHalfSize(z, canvasAspect);
+        const tau = physicsTime * c.laneFreq;
+        const baseX = c.peripheral ? c.outerX : c.innerX;
+        const baseY = c.peripheral ? c.outerY : c.innerY;
+        const x = (laneWidth * baseX + 0.9 * (0.115 * Math.sin(0.24 * tau + c.lanePhase) + 0.045 * Math.sin(0.51 * tau + 2 * c.lanePhase))) * half.halfW;
+        const y = (laneWidth * baseY + 0.9 * (0.11 * Math.cos(0.21 * tau + c.lanePhase) + 0.04 * Math.sin(0.43 * tau + 3 * c.lanePhase))) * half.halfH;
+        const q = tmpQuat.setFromEuler(new THREE.Euler(rngRecycle() * Math.PI, (rngRecycle() * 2 - 1) * Math.PI, rngRecycle() * Math.PI * 2));
+        c.body.setTranslation({ x, y, z }, true);
+        c.body.setRotation({ x: q.x, y: q.y, z: q.z, w: q.w }, true);
+        c.body.setLinvel({ x: 0, y: 0, z: C.flow.speed * 3.6 * c.pace }, true);
+        c.body.setAngvel({ x: 0, y: 0, z: 0 }, true);
+        c.prevPos.set(x, y, z); c.currPos.set(x, y, z);
+        c.prevQuat.copy(q); c.currQuat.copy(q);
+        rebuildColliderIfNeeded(c, z);
+      }
+
+      function recycleSmallCell(c) {
+        const z = -58 - rngRecycle() * 5;
+        const x = (rngRecycle() * 2 - 1) * 11.5 * C.flow.spread;
+        const y = (rngRecycle() * 2 - 1) * 7.5 * C.flow.spread;
+        const q = tmpQuat.setFromEuler(new THREE.Euler(rngRecycle() * Math.PI, (rngRecycle() * 2 - 1) * Math.PI, rngRecycle() * Math.PI * 2));
+        c.body.setTranslation({ x, y, z }, true);
+        c.body.setRotation({ x: q.x, y: q.y, z: q.z, w: q.w }, true);
+        c.body.setLinvel({ x: 0, y: 0, z: C.particles.smallSpeed * 3.6 * c.pace }, true);
+        c.prevPos.set(x, y, z); c.currPos.set(x, y, z);
+        c.prevQuat.copy(q); c.currQuat.copy(q);
+        rebuildColliderIfNeeded(c, z);
+      }
+
+      function stepPhysicsTick(dt) {
+        physicsTime += dt;
+        const velBlend = 1 - Math.exp(-C.physics.drag * dt);
+        const spinBlend = 1 - Math.exp(-0.55 * dt);
+
+        const hLvPre = heroBody.linvel();
+        const hAvPre = heroBody.angvel();
+        heroLastLinvel.set(hLvPre.x, hLvPre.y, hLvPre.z);
+        heroLastAngvel.set(hAvPre.x, hAvPre.y, hAvPre.z);
+
+        // Hero damped spring tether
+        {
+          const ht = heroBody.translation(), hr = heroBody.rotation();
+          const offX = heroAnchor.x - ht.x, offY = heroAnchor.y - ht.y, offZ = heroAnchor.z - ht.z;
+          const offLen = Math.hypot(offX, offY, offZ);
+          tmpQuat.set(hr.x, hr.y, hr.z, hr.w);
+          tmpQuatInv.copy(tmpQuat).invert();
+          tmpErrQuat.copy(heroRestQuat).multiply(tmpQuatInv);
+          if (tmpErrQuat.w < 0) tmpErrQuat.set(-tmpErrQuat.x, -tmpErrQuat.y, -tmpErrQuat.z, -tmpErrQuat.w);
+          const angle = 2 * Math.acos(clamp(tmpErrQuat.w, -1, 1));
+          const sinHalf = Math.sqrt(Math.max(0, 1 - tmpErrQuat.w * tmpErrQuat.w));
+          if (sinHalf > 1e-6) tmpAxis.set(tmpErrQuat.x / sinHalf, tmpErrQuat.y / sinHalf, tmpErrQuat.z / sinHalf);
+          else tmpAxis.set(0, 0, 0);
+
+          if (offLen < 0.00015 && angle < 0.00015 && heroLastLinvel.length() < 0.001 && heroLastAngvel.length() < 0.001) {
+            heroBody.setTranslation({ x: heroAnchor.x, y: heroAnchor.y, z: heroAnchor.z }, true);
+            heroBody.setRotation({ x: heroRestQuat.x, y: heroRestQuat.y, z: heroRestQuat.z, w: heroRestQuat.w }, true);
+            heroBody.setLinvel({ x: 0, y: 0, z: 0 }, true);
+            heroBody.setAngvel({ x: 0, y: 0, z: 0 }, true);
+          } else {
+            const k = C.physics.heroReturn * C.physics.heroReturn;
+            const damp = 2 * C.physics.heroDamping * C.physics.heroReturn;
+            heroBody.setLinvel({
+              x: heroLastLinvel.x + (offX * k - heroLastLinvel.x * damp) * dt,
+              y: heroLastLinvel.y + (offY * k - heroLastLinvel.y * damp) * dt,
+              z: heroLastLinvel.z + (offZ * k - heroLastLinvel.z * damp) * dt,
+            }, true);
+            heroBody.setAngvel({
+              x: heroLastAngvel.x + (tmpAxis.x * angle * k - heroLastAngvel.x * damp) * dt,
+              y: heroLastAngvel.y + (tmpAxis.y * angle * k - heroLastAngvel.y * damp) * dt,
+              z: heroLastAngvel.z + (tmpAxis.z * angle * k - heroLastAngvel.z * damp) * dt,
+            }, true);
+          }
+        }
+
+        const rotS = C.flow.rotation;
+        for (let i = 0; i < STREAM_COUNT; i++) {
+          const c = streamCells[i];
+          const t = c.body.translation(), lv = c.body.linvel(), av = c.body.angvel();
+          const half = getViewHalfSize(t.z, canvasAspect);
+          if (t.z > 3.3) c.passedHero = true;
+          if (t.z > 20 + C.cell.radius * c.scale || Math.abs(t.x) > Math.max(40, 1.6 * half.halfW) || Math.abs(t.y) > Math.max(30, 1.6 * half.halfH)) {
+            recycleStreamCell(c);
+            continue;
+          }
+          rebuildColliderIfNeeded(c, t.z);
+          const speed = C.flow.speed * 3.6 * c.pace;
+          const targeting = !c.peripheral && !c.hitHero && !c.passedHero && c.canAimHero;
+          let tvx = 0, tvy = 0;
+          const tvz = speed * (1 + 0.126 * Math.sin(0.29 * physicsTime + c.phase));
+
+          if (targeting && t.z < 1.3) {
+            const rem = Math.max(0, heroAnchor.z - t.z);
+            const travelT = Math.max((heroAnchor.z - t.z) / speed, 0.4);
+            tvx = clamp((heroAnchor.x + c.aimOffX - flowDirCos * 0.09 * rem - t.x) / travelT, -0.8 * speed, 0.8 * speed) * 0.92 + lv.x * 0.08;
+            tvy = clamp((heroAnchor.y + c.aimOffY - flowDirSin * 0.09 * rem - t.y) / travelT, -0.8 * speed, 0.8 * speed) * 0.92 + lv.y * 0.08;
+          } else {
+            const tau = physicsTime * c.laneFreq;
+            const useOuter = c.peripheral || c.hitHero || c.passedHero;
+            const laneX = laneWidth * (useOuter ? c.outerX : c.innerX) + 0.9 * (0.115 * Math.sin(0.24 * tau + c.lanePhase) + 0.045 * Math.sin(0.51 * tau + 2 * c.lanePhase));
+            const laneY = laneWidth * (useOuter ? c.outerY : c.innerY) + 0.9 * (0.11 * Math.cos(0.21 * tau + c.lanePhase) + 0.04 * Math.sin(0.43 * tau + 3 * c.lanePhase));
+            const laneDx = 0.9 * c.laneFreq * (0.115 * 0.24 * Math.cos(0.24 * tau + c.lanePhase) + 0.045 * 0.51 * Math.cos(0.51 * tau + 2 * c.lanePhase));
+            const laneDy = 0.9 * c.laneFreq * (-0.11 * 0.21 * Math.sin(0.21 * tau + c.lanePhase) + 0.04 * 0.43 * Math.cos(0.43 * tau + 3 * c.lanePhase));
+            const u = clamp((t.z - 2) / 10, 0, 1);
+            const peelVal = smoothstep(t.z, 2, 12) * C.cell.radius * c.scale * 1.35;
+            const peelSpd = 0.6 * u * (1 - u) * speed * C.cell.radius * c.scale * 1.35;
+            tvx = laneDx * half.halfW - (laneX * fovTan * canvasAspect * speed) / C.camera.zoom + (laneX * half.halfW + c.sx * peelVal - t.x) * 0.55 + c.sx * peelSpd;
+            tvy = laneDy * half.halfH - (laneY * fovTan * speed) / C.camera.zoom + (laneY * half.halfH + c.sy * peelVal - t.y) * 0.55 + c.sy * peelSpd;
+          }
+
+          c.body.setLinvel({ x: lv.x + (tvx - lv.x) * velBlend, y: lv.y + (tvy - lv.y) * velBlend, z: lv.z + (tvz - lv.z) * velBlend }, true);
+          c.body.setAngvel({
+            x: av.x + (Math.sin(c.phase) * rotS - av.x) * spinBlend,
+            y: av.y + (0.7 * Math.cos(c.phase) * rotS - av.y) * spinBlend,
+            z: av.z + (0.55 * Math.sin(2 * c.phase) * rotS - av.z) * spinBlend,
+          }, true);
+        }
+
+        const rotSm = C.particles.smallRotation;
+        for (let i = 0; i < SMALL_COUNT; i++) {
+          const c = smallCells[i];
+          const t = c.body.translation(), lv = c.body.linvel(), av = c.body.angvel();
+          const half = getViewHalfSize(t.z, canvasAspect);
+          if (t.z > 20 + C.cell.radius * c.scale || Math.abs(t.x) > Math.max(40, 1.6 * half.halfW) || Math.abs(t.y) > Math.max(30, 1.6 * half.halfH)) {
+            recycleSmallCell(c);
+            continue;
+          }
+          rebuildColliderIfNeeded(c, t.z);
+          const speed = C.particles.smallSpeed * 3.6 * c.pace;
+          const wallX = Math.abs(t.x) > 18 ? -0.65 * (t.x - Math.sign(t.x) * 18) : 0;
+          const wallY = Math.abs(t.y) > 12.6 ? -0.65 * (t.y - Math.sign(t.y) * 12.6) : 0;
+          const tvx = flowDirCos * speed * 0.09 + Math.sin(0.4 * physicsTime + c.phase) * 0.1974 + Math.sin(0.8 * physicsTime + 2 * c.phase) * 0.036 + wallX;
+          const tvy = flowDirSin * speed * 0.09 + Math.cos(0.32 * physicsTime + c.phase) * 0.141 + Math.cos(0.7 * physicsTime + 2 * c.phase) * 0.0288 + wallY;
+          c.body.setLinvel({ x: lv.x + (tvx - lv.x) * velBlend, y: lv.y + (tvy - lv.y) * velBlend, z: lv.z + (speed - lv.z) * velBlend }, true);
+          c.body.setAngvel({
+            x: av.x + (Math.sin(c.phase) * rotSm - av.x) * spinBlend,
+            y: av.y + (0.7 * Math.cos(c.phase) * rotSm - av.y) * spinBlend,
+            z: av.z + (0.55 * Math.sin(2 * c.phase) * rotSm - av.z) * spinBlend,
+          }, true);
+        }
+
+        const htPre = heroBody.translation(), hrPre = heroBody.rotation();
+        heroPrevPos.set(htPre.x, htPre.y, htPre.z);
+        heroPrevQuat.set(hrPre.x, hrPre.y, hrPre.z, hrPre.w);
+        for (let i = 0; i < STREAM_COUNT; i++) {
+          const c = streamCells[i], t = c.body.translation(), r = c.body.rotation();
+          c.prevPos.set(t.x, t.y, t.z); c.prevQuat.set(r.x, r.y, r.z, r.w);
+        }
+        for (let i = 0; i < SMALL_COUNT; i++) {
+          const c = smallCells[i], t = c.body.translation(), r = c.body.rotation();
+          c.prevPos.set(t.x, t.y, t.z); c.prevQuat.set(r.x, r.y, r.z, r.w);
+        }
+
+        world.step(eventQueue);
+
+        let heroHit = false;
+        const heroHandle = heroCollider.handle;
+        eventQueue.drainCollisionEvents((h1, h2, started) => {
+          if (!started) return;
+          const other = h1 === heroHandle ? h2 : h2 === heroHandle ? h1 : -1;
+          if (other === -1) return;
+          const cell = colliderHandleToCell.get(other);
+          if (cell && physicsTime - cell.lastHeroHitTime >= 0.5) {
+            cell.lastHeroHitTime = physicsTime;
+            cell.hitHero = true;
+            heroHit = true;
+          }
+        });
+
+        if (heroHit) {
+          const hLvPost = heroBody.linvel(), hAvPost = heroBody.angvel();
+          const dLvX = (hLvPost.x - heroLastLinvel.x) * C.physics.heroImpact;
+          const dLvY = (hLvPost.y - heroLastLinvel.y) * C.physics.heroImpact;
+          const dLvZ = (hLvPost.z - heroLastLinvel.z) * C.physics.heroImpact;
+          const dAvX = (hAvPost.x - heroLastAngvel.x) * C.physics.heroImpact;
+          const dAvY = (hAvPost.y - heroLastAngvel.y) * C.physics.heroImpact;
+          const dAvZ = (hAvPost.z - heroLastAngvel.z) * C.physics.heroImpact;
+
+          tmpLv.set(heroLastLinvel.x + dLvX, heroLastLinvel.y + dLvY, heroLastLinvel.z + dLvZ);
+          if (tmpLv.length() > 2.5) tmpLv.setLength(2.5);
+          tmpAv.set(heroLastAngvel.x + dAvX, heroLastAngvel.y + dAvY, heroLastAngvel.z + dAvZ);
+          if (tmpAv.length() > 2.2) tmpAv.setLength(2.2);
+
+          heroBody.setLinvel({ x: tmpLv.x, y: tmpLv.y, z: tmpLv.z }, true);
+          heroBody.setAngvel({ x: tmpAv.x, y: tmpAv.y, z: tmpAv.z }, true);
+          impactPulse = Math.min(1, Math.max(impactPulse, 2 * Math.hypot(dLvX, dLvY, dLvZ) + Math.hypot(dAvX, dAvY, dAvZ)));
+        }
+
+        impactPulse *= Math.exp(-3.8 * dt);
+
+        const htPost = heroBody.translation(), hrPost = heroBody.rotation();
+        heroCurrPos.set(htPost.x, htPost.y, htPost.z);
+        heroCurrQuat.set(hrPost.x, hrPost.y, hrPost.z, hrPost.w);
+        for (let i = 0; i < STREAM_COUNT; i++) {
+          const c = streamCells[i], t = c.body.translation(), r = c.body.rotation();
+          c.currPos.set(t.x, t.y, t.z); c.currQuat.set(r.x, r.y, r.z, r.w);
+        }
+        for (let i = 0; i < SMALL_COUNT; i++) {
+          const c = smallCells[i], t = c.body.translation(), r = c.body.rotation();
+          c.currPos.set(t.x, t.y, t.z); c.currQuat.set(r.x, r.y, r.z, r.w);
+        }
+      }
+
+      function syncMeshes(alpha) {
+        heroMesh.position.lerpVectors(heroPrevPos, heroCurrPos, alpha);
+        heroMesh.quaternion.slerpQuaternions(heroPrevQuat, heroCurrQuat, alpha);
+
+        for (let i = 0; i < STREAM_COUNT; i++) {
+          const c = streamCells[i];
+          tmpPos.lerpVectors(c.prevPos, c.currPos, alpha);
+          tmpQuat.slerpQuaternions(c.prevQuat, c.currQuat, alpha);
+          const s = c.scale * smoothstep(tmpPos.z, -56, -34);
+          tmpScale.set(s, s, s);
+          tmpMat.compose(tmpPos, tmpQuat, tmpScale);
+          streamMesh.setMatrixAt(i, tmpMat);
+        }
+        streamMesh.instanceMatrix.needsUpdate = true;
+
+        for (let i = 0; i < SMALL_COUNT; i++) {
+          const c = smallCells[i];
+          tmpPos.lerpVectors(c.prevPos, c.currPos, alpha);
+          tmpQuat.slerpQuaternions(c.prevQuat, c.currQuat, alpha);
+          const s = c.scale * smoothstep(tmpPos.z, -56, -34);
+          tmpScale.set(s, s, s);
+          tmpMat.compose(tmpPos, tmpQuat, tmpScale);
+          smallMesh.setMatrixAt(i, tmpMat);
+        }
+        smallMesh.instanceMatrix.needsUpdate = true;
+      }
+
+      function updateDust(dt) {
+        const dx = dt * 0.85 * 0.13 * flowDirCos;
+        const dy = dt * 0.85 * 0.13 * flowDirSin;
+        const dzBase = dt * 0.85 * 3.6;
+        for (let i = 0; i < DUST_COUNT; i++) {
+          const b = i * 3;
+          let x = dustBasePos[b] + dx;
+          let y = dustBasePos[b + 1] + dy;
+          let z = dustBasePos[b + 2] + dzBase * dustPace[i];
+          if (z > 18) {
+            z = -58 - rngDust() * 5;
+            x = (rngDust() * 2 - 1) * 15.5;
+            y = (rngDust() * 2 - 1) * 10.5;
+          }
+          dustBasePos[b] = x; dustBasePos[b + 1] = y; dustBasePos[b + 2] = z;
+          const ph = dustPhase[i];
+          dustDrawPos[b] = x + 0.6 * Math.sin(0.25 * sceneTime + ph);
+          dustDrawPos[b + 1] = y + 0.36 * Math.cos(0.35 * sceneTime + ph);
+          dustDrawPos[b + 2] = z;
+        }
+        dustPosAttr.needsUpdate = true;
+      }
+
+      function applyScrollStages() {
+        const p = smoothProgress;
+        const centering = smoothstep(p, 0.10, 0.38);
+        const retreat = 2.8 * smoothstep(p, 0.40, 0.72);
+        const framing = smoothstep(p, 0.74, 1.0);
+
+        if (isCompactLayout()) {
+          heroFrame.style.setProperty('--frame-inset', '0px');
+          heroFrame.style.setProperty('--scene-scale', '1');
+          heroFrame.style.setProperty('--content-scale', '1');
+        } else {
+          const inset = 24 * framing;
+          const sceneScale = Math.max(1 - (2 * inset) / Math.max(1, viewportW), 1 - (2 * inset) / Math.max(1, viewportH));
+          heroFrame.style.setProperty('--frame-inset', `${inset.toFixed(1)}px`);
+          heroFrame.style.setProperty('--scene-scale', sceneScale.toFixed(5));
+          heroFrame.style.setProperty('--content-scale', (16 / (16 + retreat)).toFixed(5));
+        }
+
+        const focusDist = C.camera.focus + retreat;
+        if (bokehPass) bokehPass.uniforms['focus'].value = focusDist;
+        dustMat.uniforms.uFocus.value = focusDist;
+
+        camera.position.set(
+          smoothPx * C.camera.parallax * (1 - centering),
+          -smoothPy * C.camera.parallax * 0.6 * (1 - centering),
+          16 + retreat
+        );
+        camera.lookAt(heroAnchor);
+      }
+
+      function renderFrame() {
+        updateVisionOverlay(sceneTime);
+        if (composer) {
+          gradePass.uniforms.uTime.value = sceneTime;
+          composer.render();
+        } else {
+          renderer.render(scene, camera);
+        }
+
+        const gl = renderer.getContext();
+        renderer.setRenderTarget(null);
+        renderer.autoClear = false;
+        renderer.clearDepth();
+
+        const prevBg = scene.background;
+        const prevDust = dustPoints.visible;
+        scene.background = null;
+        dustPoints.visible = false;
+        scene.overrideMaterial = depthOverrideMat;
+        gl.colorMask(false, false, false, false);
+        renderer.render(scene, camera);
+        gl.colorMask(true, true, true, true);
+        scene.overrideMaterial = null;
+        scene.background = prevBg;
+        dustPoints.visible = prevDust;
+
+        renderer.render(visionScene, camera);
+        renderer.autoClear = true;
+      }
+
+      // Pre-warm shaders on GPU for instant smooth first frame
+      if (!isSoftwareGl) renderer.compile(scene, camera);
+      setLoaderProgress(90);
+
+      syncMeshes(1);
+      updateDust(0);
+      applyScrollStages();
+      renderFrame();
+
+      let frameId = 0;
+      let lastTime = performance.now();
+
+      function afterDraw(cb) {
+        const gl = renderer.getContext();
+        if (gl.fenceSync) {
+          const sync = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+          gl.flush();
+          const poll = () => {
+            if (sync && gl.getSyncParameter(sync, gl.SYNC_STATUS) === gl.UNSIGNALED) {
+              frameId = setTimeout(poll, 5);
+            } else {
+              if (sync) gl.deleteSync(sync);
+              frameId = setTimeout(cb, 80);
+            }
+          };
+          frameId = setTimeout(poll, 5);
+        } else {
+          frameId = setTimeout(cb, 80);
+        }
+      }
+
+      function tick() {
+        const now = performance.now();
+        const rawElapsed = (now - lastTime) / 1000;
+        lastTime = now;
+        const dt = Math.min(Math.max(rawElapsed, 0), 0.05);
+        const physDt = Math.min(Math.max(rawElapsed, 0), 0.1);
+
+        if (isHeroVisible()) {
+          sceneTime += dt;
+
+          const rawP = getRawScrollProgress();
+          if (Math.abs(rawP - smoothProgress) <= 0.0001) smoothProgress = rawP;
+          else smoothProgress += (rawP - smoothProgress) * (1 - Math.exp(-11 * dt));
+
+          const ptrFactor = 1 - Math.exp(-dt / C.camera.parallaxSmoothing);
+          smoothPx += (rawPx - smoothPx) * ptrFactor;
+          smoothPy += (rawPy - smoothPy) * ptrFactor;
+
+          accumulator += physDt;
+          let steps = 0;
+          while (accumulator >= FIXED_DT && steps < 4) {
+            stepPhysicsTick(FIXED_DT);
+            accumulator -= FIXED_DT;
+            steps++;
+          }
+          if (accumulator >= FIXED_DT) accumulator = 0;
+
+          syncMeshes(accumulator / FIXED_DT);
+          updateDust(dt);
+          applyScrollStages();
+          renderFrame();
+        }
+
+        if (isSoftwareGl) afterDraw(tick);
+        else frameId = requestAnimationFrame(tick);
+      }
+
+      setLoaderProgress(100);
+      dismissLoader();
+      if (isSoftwareGl) afterDraw(tick);
+      else frameId = requestAnimationFrame(tick);
+    }
+
+    initScene().catch((err) => {
+      console.error('Sera Lab 3D init failed:', err);
+      showLoaderError();
+    });
+  </script>
+</body>
+</html>
